@@ -10,7 +10,7 @@
 ### AI & Data Science Graduate | Data Analytics | AI & ML | Data Engineering
 
 <p>
-  <img src="https://komarev.com/ghpvc/?username=themanroshan&label=Profile%10Views&color=0e75b6&style=flat-square&base=2" alt="Profile views" />
+  <img src="https://komarev.com/ghpvc/?username=themanroshan&label=Profile%20Views&color=0e75b6&style=flat-square&base=0" alt="Profile views" />
   <img src="https://img.shields.io/github/followers/themanroshan?label=Followers&style=flat-square" alt="GitHub followers" />
 </p>
 
