@@ -1,133 +1,133 @@
 
+<!-- ================================================== -->
+<!--                   INTRODUCTION                      -->
+<!-- ================================================== -->
+
 <div align="center">
 
-# 👋 Hi, I'm Roshan Manjal
+# Hi, I'm Roshan Manjal 👋
 
-### AI & Data Science Graduate | Data Analytics | AI & ML | Business Intelligence
+### AI & Data Science Graduate | Data Analytics | AI & ML | Data Engineering
 
-<p align="center">
-  <a href="https://github.com/YOUR-GITHUB-USERNAME">
-    <img src="https://img.shields.io/badge/GitHub-Profile-black?style=for-the-badge&logo=github" />
-  </a>
-  <a href="YOUR-LINKEDIN-URL">
-    <img src="https://img.shields.io/badge/LinkedIn-Connect-blue?style=for-the-badge&logo=linkedin" />
-  </a>
-  <a href="mailto:YOUR-EMAIL">
-    <img src="https://img.shields.io/badge/Email-Contact-red?style=for-the-badge&logo=gmail" />
-  </a>
+<p>
+  <img src="https://komarev.com/ghpvc/?username=themanroshan&label=Profile%20Views&color=0e75b6&style=flat-square&base=2" alt="Profile views" />
+  <img src="https://img.shields.io/github/followers/themanroshan?label=Followers&style=flat-square" alt="GitHub followers" />
 </p>
 
 </div>
 
 ---
 
-## 👨‍💻 About Me
+## 🚀 About Me
 
-🎓 Final-year B.E. student in Artificial Intelligence & Data Science at VESIT, Mumbai.
+I'm a final-year **B.E. Artificial Intelligence & Data Science** student at Vivekanand Education Society's Institute of Technology (VESIT), Mumbai.
 
-📊 Interested in Data Analytics, Business Intelligence, Data Science and data-driven problem-solving.
+I'm interested in transforming data into meaningful insights, building intelligent applications, exploring machine learning and developing practical solutions using data and AI technologies.
 
-🤖 Exploring Artificial Intelligence, Machine Learning, Generative AI and RAG-based applications.
-
-🗄️ Interested in SQL, database systems, data modeling and data engineering.
-
-💼 Experience through Data Analyst and Data Science internships.
-
-🚀 Building practical projects that combine data, analytics and AI.
-
----
-
-## 🎯 Areas of Interest
-
-- 📊 Data Analytics & Business Intelligence
-- 🧠 Artificial Intelligence & Machine Learning
-- 🗄️ Data Engineering & SQL
-- 📈 Data Science & Statistical Analysis
-- 🤖 Generative AI & RAG
-- ⚙️ Data Quality & Automation
+- 🎓 Pursuing B.E. in Artificial Intelligence & Data Science
+- 📊 Interested in Data Analytics, Business Intelligence and Data Science
+- 🤖 Exploring Artificial Intelligence, Machine Learning and Generative AI
+- 🗄️ Working with Python, SQL, databases and data visualization
+- 🧠 Exploring LLMs, embeddings and Retrieval-Augmented Generation (RAG)
+- 💼 Internship experience in Data Analytics and Data Science
+- 🌱 Continuously learning, building projects and improving my technical skills
+- 🎯 Open to entry-level opportunities, internships and graduate trainee roles in AI, Data and Technology
 
 ---
 
 ## 🛠️ Technical Skills
 
-### Programming & Querying
+### Programming & Data Analysis
 
 <p>
-<img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" />
-<img src="https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white" />
-<img src="https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=java&logoColor=white" />
+  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" />
+  <img src="https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white" />
+  <img src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white" />
+  <img src="https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white" />
 </p>
 
-### Data Analytics & Visualization
+### Data Visualization & Business Intelligence
 
 <p>
-<img src="https://img.shields.io/badge/Power_BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black" />
-<img src="https://img.shields.io/badge/Excel-217346?style=for-the-badge&logo=microsoft-excel&logoColor=white" />
-<img src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white" />
-<img src="https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white" />
-<img src="https://img.shields.io/badge/Matplotlib-11557C?style=for-the-badge" />
-<img src="https://img.shields.io/badge/Plotly-3F4F75?style=for-the-badge&logo=plotly&logoColor=white" />
+  <img src="https://img.shields.io/badge/Power_BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black" />
+  <img src="https://img.shields.io/badge/Microsoft_Excel-217346?style=for-the-badge&logo=microsoftexcel&logoColor=white" />
+  <img src="https://img.shields.io/badge/Plotly-3F4F75?style=for-the-badge&logo=plotly&logoColor=white" />
+  <img src="https://img.shields.io/badge/Matplotlib-11557C?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/Seaborn-4C72B0?style=for-the-badge" />
 </p>
 
-### AI & Machine Learning
+### Artificial Intelligence & Machine Learning
 
 <p>
-<img src="https://img.shields.io/badge/Machine_Learning-orange?style=for-the-badge" />
-<img src="https://img.shields.io/badge/Generative_AI-purple?style=for-the-badge" />
-<img src="https://img.shields.io/badge/LLMs-blue?style=for-the-badge" />
-<img src="https://img.shields.io/badge/RAG-green?style=for-the-badge" />
-<img src="https://img.shields.io/badge/Embeddings-purple?style=for-the-badge" />
-<img src="https://img.shields.io/badge/Scikit--learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white" />
+  <img src="https://img.shields.io/badge/Machine_Learning-102230?style=for-the-badge&logo=scikitlearn&logoColor=white" />
+  <img src="https://img.shields.io/badge/Generative_AI-412991?style=for-the-badge&logo=openai&logoColor=white" />
+  <img src="https://img.shields.io/badge/LLMs-000000?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/RAG-8A2BE2?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/Embeddings-008080?style=for-the-badge" />
 </p>
 
-### Databases & Tools
+### Databases & Development Tools
 
 <p>
-<img src="https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white" />
-<img src="https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white" />
-<img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" />
-<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
-<img src="https://img.shields.io/badge/AWS-232F3E?style=for-the-badge&logo=amazonaws&logoColor=white" />
-<img src="https://img.shields.io/badge/Streamlit-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white" />
+  <img src="https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white" />
+  <img src="https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white" />
+  <img src="https://img.shields.io/badge/Streamlit-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white" />
+  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" />
+  <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
+  <img src="https://img.shields.io/badge/AWS-232F3E?style=for-the-badge&logo=amazonaws&logoColor=white" />
 </p>
 
 ---
 
-## 🚀 Featured Projects
+## 📌 Featured Projects
 
-### 📊 RetailPulse — Indian Retail Sales Intelligence
+### 🛍️ RetailPulse — Indian Retail Sales Intelligence
 
-Analyzed 10,000 synthetic retail transactions to examine sales, profitability, product performance, regional trends and discount impact.
+A data analytics project focused on exploring retail sales, profitability, product performance, regional trends and discount-related patterns.
 
-**Tech:** Python, Pandas, MySQL, SQL, Streamlit, Plotly
+- Analyzed 10,000 synthetic retail transactions
+- Performed data analysis using Python and Pandas
+- Used SQL and MySQL for analytical queries
+- Developed interactive dashboards and visualizations
+- Built an interactive application using Streamlit and Plotly
 
-🔗 [GitHub Repository](https://github.com/YOUR-USERNAME/RETAILPULSE-REPO)
+**Tech Stack:** Python, Pandas, MySQL, SQL, Streamlit, Plotly
 
-🌐 [Live Application](YOUR-RETAILPULSE-LIVE-LINK)
+🔗 [GitHub Repository](https://github.com/themanroshan/Retail_Sales_Intelligence)
 
 ---
 
-### 💰 MSME CreditLens — MSME Credit Analytics
+### 🏦 MSME CreditLens — MSME Credit Analytics
 
-Analyzed public MSME credit-related data, processed datasets using Python and Pandas, structured data in a MySQL star schema, and developed Power BI and Excel reports.
+A data analytics project focused on MSME credit-related data and analytical reporting using data processing, relational modeling and business intelligence tools.
 
-**Tech:** Python, Pandas, MySQL, SQL, Power BI, Excel, Pytest
+- Worked with public MSME credit-related datasets
+- Performed data processing and analytical workflows using Python
+- Designed a MySQL analytical schema
+- Created a multi-page Power BI dashboard
+- Developed Excel-based analytical reporting
+- Incorporated testing using Pytest
 
-🔗 [GitHub Repository](https://github.com/YOUR-USERNAME/MSME-CREDITLENS-REPO)
+**Tech Stack:** Python, Pandas, MySQL, Power BI, Excel, Pytest
 
-📊 [Power BI Dashboard](YOUR-POWERBI-LINK)
+🔗 [GitHub Repository](https://github.com/themanroshan/MSME_CreditLens)
 
 ---
 
 ### 🤖 StudyAI Assistant — AI-Powered Study Assistant
 
-Developed an AI-powered learning assistant using document processing, chunking, embeddings and RAG-based retrieval to support context-aware question answering.
+An AI-powered study assistant designed to process documents and provide context-based responses using Retrieval-Augmented Generation.
 
-**Tech:** Python, MongoDB, Groq API, Embeddings, RAG
+- Document processing and text extraction
+- Text chunking and embeddings
+- Retrieval-Augmented Generation (RAG)
+- Context-based response generation
+- Integration with Groq API
+- MongoDB-based data handling
 
-🔗 [GitHub Repository](https://github.com/YOUR-USERNAME/STUDYAI-REPO)
+**Tech Stack:** Python, RAG, LLMs, Embeddings, Groq API, MongoDB
 
-🌐 [Live Application](YOUR-STUDYAI-LIVE-LINK)
+🔗 [GitHub Repository](https://github.com/themanroshan/StudyAI_Assistant)
 
 ---
 
@@ -135,27 +135,35 @@ Developed an AI-powered learning assistant using document processing, chunking, 
 
 ### Data Analyst Intern — CodeAlpha
 
-- Web scraping, data cleaning, EDA, sentiment analysis and visualization.
-- Python, Pandas, NumPy, Matplotlib and Seaborn.
+**June 2026 – July 2026 | Remote**
+
+- Worked on data analysis workflows, data preprocessing and exploratory data analysis.
+- Explored web scraping, data cleaning, sentiment analysis and visualization.
+- Utilized Python, Pandas, NumPy, Matplotlib and Seaborn.
 
 ### Data Science Intern — XYLOFY
 
-- Data preprocessing, EDA and feature engineering.
-- Exposure to sales forecasting and demand-intelligence workflows using SARIMA, Prophet and XGBoost.
+**June 2026 – July 2026 | Remote**
+
+- Worked with data preprocessing, exploratory data analysis and feature engineering.
+- Explored forecasting and demand intelligence workflows.
+- Worked with forecasting approaches including SARIMA, Prophet and XGBoost.
 
 ---
 
 ## 🎓 Education
 
-**B.E. Artificial Intelligence & Data Science**
+**Bachelor of Engineering — Artificial Intelligence & Data Science**
 
 Vivekanand Education Society's Institute of Technology (VESIT), Mumbai
 
-2023–2027 | CGPA: 8.10/10
+2023 – 2027
+
+**CGPA: 8.10/10**
 
 ---
 
-## 🏅 Certifications
+## 📜 Certifications
 
 - AWS Cloud Practitioner
 - AWS Generative AI
@@ -165,44 +173,46 @@ Vivekanand Education Society's Institute of Technology (VESIT), Mumbai
 
 ## 📊 GitHub Statistics
 
-<p align="center">
+<div align="center">
 
-<img src="https://github-readme-stats.vercel.app/api?username=YOUR-USERNAME&show_icons=true&hide_border=true" width="48%" />
+<img height="180em" src="https://github-readme-stats.vercel.app/api?username=themanroshan&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" />
 
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR-USERNAME&layout=compact&hide_border=true" width="48%" />
+<img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=themanroshan&layout=compact&theme=tokyonight&hide_border=true" />
 
-</p>
-
----
-
-## 👀 Profile Views
-
-<img src="https://komarev.com/ghpvc/?username=YOUR-USERNAME&label=Profile%20Views&color=blue&style=flat" />
+</div>
 
 ---
 
-## 🤝 Let's Connect
+## 🔥 Contribution Streak
+
+<div align="center">
+
+<img src="https://streak-stats.demolab.com?user=themanroshan&theme=tokyonight&hide_border=true" />
+
+</div>
+
+---
+
+## 🤝 Connect With Me
 
 <p align="center">
+  <a href="https://www.linkedin.com/in/theroshanm">
+    <img src="https://img.shields.io/badge/LinkedIn-Connect-blue?style=for-the-badge&logo=linkedin" />
+  </a>
 
-<a href="YOUR-LINKEDIN-URL">
-<img src="https://img.shields.io/badge/LinkedIn-Connect-blue?style=for-the-badge&logo=linkedin" />
-</a>
+  <a href="mailto:roshan.y.manjal@gmail.com">
+    <img src="https://img.shields.io/badge/Email-Contact-red?style=for-the-badge&logo=gmail&logoColor=white" />
+  </a>
 
-<a href="mailto:YOUR-EMAIL">
-<img src="https://img.shields.io/badge/Email-Contact-red?style=for-the-badge&logo=gmail" />
-</a>
-
-<a href="https://github.com/YOUR-USERNAME">
-<img src="https://img.shields.io/badge/GitHub-Profile-black?style=for-the-badge&logo=github" />
-</a>
-
+  <a href="https://github.com/themanroshan">
+    <img src="https://img.shields.io/badge/GitHub-Profile-black?style=for-the-badge&logo=github" />
+  </a>
 </p>
 
 ---
 
 <div align="center">
 
-### Learning • Building • Analyzing • Growing 🚀
+### 💡 Turning Data into Insights | Building with AI | Learning Every Day
 
 </div>
