@@ -19,20 +19,21 @@
 
 <div align="center">
 
-## 🚀 AI Engineer & Data Scientist
+## 🚀 AI | Data | Analytics
 
 </div>
 
 ```yaml
 Current Focus: Building production-ready AI systems and data infrastructure
 Expertise: Data Engineering • Analytics • Applied AI • Business Intelligence
-Education: B.E. Artificial Intelligence & Data Science — VESIT Mumbai | CGPA 8.10/10 | 2023–2027
+Education: B.E. Artificial Intelligence & Data Science — VESIT Mumbai | **CGPA 8.10/10** | 2023–2027
 ```
 
-I architect **data systems** that solve real problems — from ETL pipelines and analytics dashboards to **AI-powered applications** using LLMs and RAG. My work emphasizes **clean code**, **reproducible workflows**, and insights that drive actual business outcomes.
+I'm an AI and Data Science engineer specializing in building **end-to-end data solutions** — from ETL pipelines and real-time analytics dashboards to **production AI applications** powered by LLMs, RAG, and forecasting models. I transform raw data into actionable intelligence that drives business decisions.
 
-**Currently exploring:** Retrieval-Augmented Generation • Time-Series Forecasting • Scalable BI Architecture
+My work spans **data engineering** (MySQL, MongoDB, Supabase), **analytics** (Power BI, Plotly, Pandas), and **applied AI** (retrieval-augmented generation, time-series forecasting, NLP). I prioritize clean architecture, automated testing, and systems that scale.
 
+**Currently exploring:** Advanced RAG architectures • Multi-agent LLM systems • Real-time streaming analytics
 ---
 
 <div align="center">
