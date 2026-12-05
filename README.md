@@ -1,218 +1,50 @@
+# Roshan Manjal
 
-<!-- ================================================== -->
-<!--                   INTRODUCTION                      -->
-<!-- ================================================== -->
+**AI & Data Science | Data Analytics · Business Intelligence · Software Development**
 
-<div align="center">
+I am an Artificial Intelligence and Data Science undergraduate at VESIT, Mumbai (2023–2027). My academic and personal work explores data processing, analytical reporting and AI-enabled applications, with an emphasis on reproducible workflows and clear communication of results.
 
-# Hi, I'm Roshan Manjal 👋
+[LinkedIn](https://www.linkedin.com/in/roshanmanjal) · [HackerRank](https://www.hackerrank.com/profile/theengineerboy) · [Email](mailto:roshan.y.manjal@gmail.com)
 
-### AI & Data Science Graduate | Data Analytics | AI & ML | Data Engineering
+![Profile views (includes a starting offset of 78)](https://komarev.com/ghpvc/?username=themanroshan&color=0e7490&style=flat-square&base=78)
 
-<p>
-  <img src="https://komarev.com/ghpvc/?username=themanroshan&label=Profile%20Views&color=0e75b6&style=flat-square&base=0" alt="Profile views" />
-  <img src="https://img.shields.io/github/followers/themanroshan?label=Followers&style=flat-square" alt="GitHub followers" />
-</p>
+## Selected engineering projects
 
-</div>
+| Project | Technical implementation | Evidence |
+|---|---|---|
+| **RetailPulse** | Python, Pandas, MySQL, Streamlit, Plotly | 10,000 synthetic retail transactions; sales, profitability and discount analysis. [Source](https://github.com/themanroshan/Retail_Sales_Intelligence) · [Demo](https://retaisalesintelligence.streamlit.app/) |
+| **MSME CreditLens** | Python, MySQL star schema, Power BI, Excel, Pytest | Public CGTMSE and ECLGS data; four report pages, nine Excel sheets and 18 automated tests. |
+| **StudyAI Assistant** | Python, MongoDB, Groq API, embeddings, RAG | Collaborative document Q&A application with chunking and retrieval. [Source](https://github.com/themanroshan/StudyAI_Assistant) · [Demo](https://studyai256.vercel.app/) |
 
----
+## Technical toolkit
 
-## 🚀 About Me
+- **Languages:** Python, SQL, Java
+- **Analytics:** Pandas, NumPy, Power BI, Excel, Plotly, Matplotlib, Seaborn
+- **Data systems:** MySQL, MongoDB, Supabase
+- **Applied AI:** LLMs, RAG, embeddings, Groq API; exposure to SARIMA, Prophet and XGBoost
+- **Development:** GitHub, VS Code, Jupyter, Streamlit, Pytest
 
-I'm a final-year **B.E. Artificial Intelligence & Data Science** student at Vivekanand Education Society's Institute of Technology (VESIT), Mumbai.
+## Experience
 
-I'm interested in transforming data into meaningful insights, building intelligent applications, exploring machine learning and developing practical solutions using data and AI technologies.
+**CodeAlpha — Data Analyst Intern (Virtual)** · Jun–Jul 2026  
+Web scraping, data cleaning, exploratory analysis, sentiment analysis and visualization.
 
-- 🎓 Pursuing B.E. in Artificial Intelligence & Data Science
-- 📊 Interested in Data Analytics, Business Intelligence and Data Science
-- 🤖 Exploring Artificial Intelligence, Machine Learning and Generative AI
-- 🗄️ Working with Python, SQL, databases and data visualization
-- 🧠 Exploring LLMs, embeddings and Retrieval-Augmented Generation (RAG)
-- 💼 Internship experience in Data Analytics and Data Science
-- 🌱 Continuously learning, building projects and improving my technical skills
-- 🎯 Open to entry-level opportunities, internships and graduate trainee roles in AI, Data and Technology
+**XYLOFY AI — Data Science Intern (Virtual)** · Jun–Jul 2026  
+Data preprocessing, feature engineering and sales forecasting model evaluation.
 
----
+**SYRUS 7.0 — HospAI** · College hackathon  
+Collaborated on dataset and dashboard work for hospital operational bottleneck analysis.
 
-## 🛠️ Technical Skills
+## Education & credentials
 
-### Programming & Data Analysis
+**B.E. Artificial Intelligence and Data Science**, VESIT, Mumbai · 2023–2027 · CGPA 8.10/10
 
-<p>
-  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" />
-  <img src="https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white" />
-  <img src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white" />
-  <img src="https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white" />
-</p>
+AWS Academy Cloud Foundations · AWS Academy Generative AI Foundations · [NVIDIA DLI Fundamentals of Deep Learning](https://learn.nvidia.com/certificates?id=23naSj4uQs2IG3I7-jMVpA)
 
-### Data Visualization & Business Intelligence
+[AWS credential link 1](https://www.credly.com/earner/earned/badge/eb4c16d3-edc9-4092-beff-3f13625a9538) · [AWS credential link 2](https://www.credly.com/earner/earned/badge/ece0744d-4ebe-432b-8554-ae6842318614)
 
-<p>
-  <img src="https://img.shields.io/badge/Power_BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black" />
-  <img src="https://img.shields.io/badge/Microsoft_Excel-217346?style=for-the-badge&logo=microsoftexcel&logoColor=white" />
-  <img src="https://img.shields.io/badge/Plotly-3F4F75?style=for-the-badge&logo=plotly&logoColor=white" />
-  <img src="https://img.shields.io/badge/Matplotlib-11557C?style=for-the-badge" />
-  <img src="https://img.shields.io/badge/Seaborn-4C72B0?style=for-the-badge" />
-</p>
+## GitHub activity
 
-### Artificial Intelligence & Machine Learning
+![Contribution activity](https://github-readme-activity-graph.vercel.app/graph?username=themanroshan&theme=github-compact&hide_border=true)
 
-<p>
-  <img src="https://img.shields.io/badge/Machine_Learning-102230?style=for-the-badge&logo=scikitlearn&logoColor=white" />
-  <img src="https://img.shields.io/badge/Generative_AI-412991?style=for-the-badge&logo=openai&logoColor=white" />
-  <img src="https://img.shields.io/badge/LLMs-000000?style=for-the-badge" />
-  <img src="https://img.shields.io/badge/RAG-8A2BE2?style=for-the-badge" />
-  <img src="https://img.shields.io/badge/Embeddings-008080?style=for-the-badge" />
-</p>
-
-### Databases & Development Tools
-
-<p>
-  <img src="https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white" />
-  <img src="https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white" />
-  <img src="https://img.shields.io/badge/Streamlit-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white" />
-  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" />
-  <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
-  <img src="https://img.shields.io/badge/AWS-232F3E?style=for-the-badge&logo=amazonaws&logoColor=white" />
-</p>
-
----
-
-## 📌 Featured Projects
-
-### 🛍️ RetailPulse — Indian Retail Sales Intelligence
-
-A data analytics project focused on exploring retail sales, profitability, product performance, regional trends and discount-related patterns.
-
-- Analyzed 10,000 synthetic retail transactions
-- Performed data analysis using Python and Pandas
-- Used SQL and MySQL for analytical queries
-- Developed interactive dashboards and visualizations
-- Built an interactive application using Streamlit and Plotly
-
-**Tech Stack:** Python, Pandas, MySQL, SQL, Streamlit, Plotly
-
-🔗 [GitHub Repository](https://github.com/themanroshan/Retail_Sales_Intelligence)
-
----
-
-### 🏦 MSME CreditLens — MSME Credit Analytics
-
-A data analytics project focused on MSME credit-related data and analytical reporting using data processing, relational modeling and business intelligence tools.
-
-- Worked with public MSME credit-related datasets
-- Performed data processing and analytical workflows using Python
-- Designed a MySQL analytical schema
-- Created a multi-page Power BI dashboard
-- Developed Excel-based analytical reporting
-- Incorporated testing using Pytest
-
-**Tech Stack:** Python, Pandas, MySQL, Power BI, Excel, Pytest
-
-🔗 [GitHub Repository](https://github.com/themanroshan/MSME_CreditLens)
-
----
-
-### 🤖 StudyAI Assistant — AI-Powered Study Assistant
-
-An AI-powered study assistant designed to process documents and provide context-based responses using Retrieval-Augmented Generation.
-
-- Document processing and text extraction
-- Text chunking and embeddings
-- Retrieval-Augmented Generation (RAG)
-- Context-based response generation
-- Integration with Groq API
-- MongoDB-based data handling
-
-**Tech Stack:** Python, RAG, LLMs, Embeddings, Groq API, MongoDB
-
-🔗 [GitHub Repository](https://github.com/themanroshan/StudyAI_Assistant)
-
----
-
-## 💼 Internship Experience
-
-### Data Analyst Intern — CodeAlpha
-
-**June 2026 – July 2026 | Remote**
-
-- Worked on data analysis workflows, data preprocessing and exploratory data analysis.
-- Explored web scraping, data cleaning, sentiment analysis and visualization.
-- Utilized Python, Pandas, NumPy, Matplotlib and Seaborn.
-
-### Data Science Intern — XYLOFY
-
-**June 2026 – July 2026 | Remote**
-
-- Worked with data preprocessing, exploratory data analysis and feature engineering.
-- Explored forecasting and demand intelligence workflows.
-- Worked with forecasting approaches including SARIMA, Prophet and XGBoost.
-
----
-
-## 🎓 Education
-
-**Bachelor of Engineering — Artificial Intelligence & Data Science**
-
-Vivekanand Education Society's Institute of Technology (VESIT), Mumbai
-
-2023 – 2027
-
-**CGPA: 8.10/10**
-
----
-
-## 📜 Certifications
-
-- AWS Cloud Practitioner
-- AWS Generative AI
-- NVIDIA Deep Learning
-
----
-
-## 📊 GitHub Statistics
-
-<div align="center">
-
-<img height="180em" src="https://github-readme-stats.vercel.app/api?username=themanroshan&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" />
-
-<img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=themanroshan&layout=compact&theme=tokyonight&hide_border=true" />
-
-</div>
-
----
-
-## 🔥 Contribution Streak
-
-<div align="center">
-
-<img src="https://streak-stats.demolab.com?user=themanroshan&theme=tokyonight&hide_border=true" />
-
-</div>
-
----
-
-## 🤝 Connect With Me
-
-<p align="center">
-  <a href="https://www.linkedin.com/in/theroshanm">
-    <img src="https://img.shields.io/badge/LinkedIn-Connect-blue?style=for-the-badge&logo=linkedin" />
-  </a>
-
-  <a href="mailto:roshan.y.manjal@gmail.com">
-    <img src="https://img.shields.io/badge/Email-Contact-red?style=for-the-badge&logo=gmail&logoColor=white" />
-  </a>
-
-  <a href="https://github.com/themanroshan">
-    <img src="https://img.shields.io/badge/GitHub-Profile-black?style=for-the-badge&logo=github" />
-  </a>
-</p>
-
----
-
-<div align="center">
-
-### 💡 Turning Data into Insights | Building with AI | Learning Every Day
-
-</div>
+[View repositories and contributions](https://github.com/themanroshan)
