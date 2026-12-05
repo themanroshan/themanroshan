@@ -1,21 +1,23 @@
 <div align="center">
 
-<!-- Animated Header -->
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0e7490,100:6366f1&height=200&section=header&text=Roshan%20Manjal&fontSize=52&fontColor=ffffff&fontAlignY=38&desc=AI%20%26%20Data%20Science%20%7C%20Analytics%20%7C%20Building%20things%20that%20matter&descAlignY=58&descSize=16" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:1a1f2e,100:0e7490&height=220&section=header&text=Roshan%20Manjal&fontSize=56&fontColor=58d6f5&fontAlignY=40&desc=AI%20%26%20Data%20Science%20%E2%80%83%7C%E2%80%83%20Analytics%20%E2%80%83%7C%E2%80%83%20Building%20things%20that%20matter&descAlignY=60&descSize=15&descColor=94a3b8" width="100%"/>
 
-<!-- Typing animation -->
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&duration=3000&pause=800&color=0E7490&center=true&vCenter=true&multiline=false&width=600&lines=AI+%26+Data+Science+Undergrad+%40+VESIT+Mumbai;Data+Analytics+%7C+BI+%7C+AI+Applications;Turning+raw+data+into+real+decisions+%F0%9F%9A%80)](https://git.io/typing-svg)
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&duration=2800&pause=900&color=58D6F5&center=true&vCenter=true&width=620&lines=AI+%26+Data+Science+Undergrad+%40+VESIT+Mumbai+%F0%9F%87%AE%F0%9F%87%B3;Data+Analytics+%7C+BI+%7C+AI+Applications;RAG+%C2%B7+LLMs+%C2%B7+Forecasting+%C2%B7+Dashboards;Turning+raw+data+into+real+decisions+%F0%9F%9A%80)](https://git.io/typing-svg)
 
-<!-- Badges -->
+<br/>
+
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Roshan%20Manjal-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/roshanmanjal)
-[![HackerRank](https://img.shields.io/badge/HackerRank-theengineerboy-00EA64?style=for-the-badge&logo=hackerrank&logoColor=white)](https://www.hackerrank.com/profile/theengineerboy)
-[![GitHub](https://img.shields.io/badge/GitHub-themanroshan-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/themanroshan)
-[![Email](https://img.shields.io/badge/Email-roshan.y.manjal%40gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:roshan.y.manjal@gmail.com)
+[![HackerRank](https://img.shields.io/badge/HackerRank-theengineerboy-00EA64?style=for-the-badge&logo=hackerrank&logoColor=black)](https://www.hackerrank.com/profile/theengineerboy)
+[![GitHub](https://img.shields.io/badge/GitHub-themanroshan-161b22?style=for-the-badge&logo=github&logoColor=white)](https://github.com/themanroshan)
+[![Email](https://img.shields.io/badge/Gmail-roshan.y.manjal-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:roshan.y.manjal@gmail.com)
 
-<!-- Profile Views -->
+<br/>
+
 ![Profile Views](https://komarev.com/ghpvc/?username=themanroshan&color=0e7490&style=for-the-badge&label=PROFILE+VIEWS&base=55)
 
 </div>
+
+<br/>
 
 ---
 
@@ -23,11 +25,12 @@
 
 ```python
 roshan = {
-    "degree"   : "B.E. Artificial Intelligence & Data Science",
-    "college"  : "VESIT, Mumbai  (2023 → 2027)",
-    "cgpa"     : 8.10,
-    "focus"    : ["Data Analytics", "Business Intelligence", "AI Applications"],
-    "mantra"   : "Reproducible workflows · Clear insights · Real impact"
+    "degree"      : "B.E. Artificial Intelligence & Data Science",
+    "university"  : "VESIT, Mumbai  (2023 → 2027)",
+    "cgpa"        : 8.10,
+    "focus"       : ["Data Analytics", "Business Intelligence", "AI Applications"],
+    "currently"   : "Building data pipelines, dashboards & AI-powered tools",
+    "mantra"      : "Reproducible workflows · Clear insights · Real impact 🚀"
 }
 ```
 
@@ -39,39 +42,25 @@ roshan = {
 
 **Languages**
 
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![SQL](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
-![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
+[![My Skills](https://skillicons.dev/icons?i=python,java,mysql&theme=dark)](https://skillicons.dev)
 
-**Analytics & Visualisation**
+**AI / ML & Analytics**
 
-![Pandas](https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white)
-![NumPy](https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white)
-![Power BI](https://img.shields.io/badge/Power%20BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black)
-![Plotly](https://img.shields.io/badge/Plotly-3F4F75?style=for-the-badge&logo=plotly&logoColor=white)
-![Matplotlib](https://img.shields.io/badge/Matplotlib-11557C?style=for-the-badge&logo=python&logoColor=white)
-![Excel](https://img.shields.io/badge/Excel-217346?style=for-the-badge&logo=microsoftexcel&logoColor=white)
+[![My Skills](https://skillicons.dev/icons?i=tensorflow,pytorch&theme=dark)](https://skillicons.dev)
+
+`Pandas` &nbsp;`NumPy` &nbsp;`Plotly` &nbsp;`Matplotlib` &nbsp;`Seaborn` &nbsp;`Power BI` &nbsp;`Excel`
+
+`LLMs` &nbsp;`RAG` &nbsp;`Embeddings` &nbsp;`Groq API` &nbsp;`SARIMA` &nbsp;`Prophet` &nbsp;`XGBoost`
 
 **Data Systems**
 
-![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
-![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white)
-![Supabase](https://img.shields.io/badge/Supabase-3ECF8E?style=for-the-badge&logo=supabase&logoColor=white)
+[![My Skills](https://skillicons.dev/icons?i=mysql,mongodb,supabase&theme=dark)](https://skillicons.dev)
 
-**AI / ML**
+**Dev & Tools**
 
-![LLMs](https://img.shields.io/badge/LLMs-FF6F00?style=for-the-badge&logo=openai&logoColor=white)
-![RAG](https://img.shields.io/badge/RAG-6366F1?style=for-the-badge&logo=semantic-web&logoColor=white)
-![Groq](https://img.shields.io/badge/Groq%20API-F55036?style=for-the-badge&logo=groq&logoColor=white)
-![XGBoost](https://img.shields.io/badge/XGBoost-189AB4?style=for-the-badge&logo=python&logoColor=white)
+[![My Skills](https://skillicons.dev/icons?i=git,github,vscode,jupyter,docker&theme=dark)](https://skillicons.dev)
 
-**Dev Tools**
-
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![VS Code](https://img.shields.io/badge/VS%20Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white)
-![Jupyter](https://img.shields.io/badge/Jupyter-F37626?style=for-the-badge&logo=jupyter&logoColor=white)
-![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white)
-![Pytest](https://img.shields.io/badge/Pytest-0A9EDC?style=for-the-badge&logo=pytest&logoColor=white)
+`Streamlit` &nbsp;`Pytest` &nbsp;`Jupyter`
 
 </div>
 
@@ -84,27 +73,27 @@ roshan = {
 <td width="50%" valign="top">
 
 ### 🛒 RetailPulse
-> Sales intelligence dashboard for retail analytics
+> Sales intelligence dashboard
 
 - 10,000 synthetic retail transactions
-- Sales, profitability & discount analysis
+- Sales, profitability & discount deep-dive
 - **Stack:** Python · Pandas · MySQL · Streamlit · Plotly
 
-[![Source](https://img.shields.io/badge/Source-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/themanroshan/Retail_Sales_Intelligence)
-[![Live Demo](https://img.shields.io/badge/Live%20Demo-FF4B4B?style=flat-square&logo=streamlit&logoColor=white)](https://retaisalesintelligence.streamlit.app/)
+[![Source](https://img.shields.io/badge/Source%20Code-161b22?style=for-the-badge&logo=github&logoColor=white)](https://github.com/themanroshan/Retail_Sales_Intelligence)
+[![Live Demo](https://img.shields.io/badge/Live%20Demo-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white)](https://retaisalesintelligence.streamlit.app/)
 
 </td>
 <td width="50%" valign="top">
 
 ### 🤖 StudyAI Assistant
-> Collaborative RAG-powered document Q&A
+> RAG-powered collaborative document Q&A
 
-- Chunking + embedding + retrieval pipeline
-- Multi-user collaborative document chat
-- **Stack:** Python · MongoDB · Groq API · Embeddings · RAG
+- Chunking → embedding → retrieval pipeline
+- Multi-user document chat with Groq LLM
+- **Stack:** Python · MongoDB · Groq API · RAG
 
-[![Source](https://img.shields.io/badge/Source-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/themanroshan/StudyAI_Assistant)
-[![Live Demo](https://img.shields.io/badge/Live%20Demo-000000?style=flat-square&logo=vercel&logoColor=white)](https://studyai256.vercel.app/)
+[![Source](https://img.shields.io/badge/Source%20Code-161b22?style=for-the-badge&logo=github&logoColor=white)](https://github.com/themanroshan/StudyAI_Assistant)
+[![Live Demo](https://img.shields.io/badge/Live%20Demo-000000?style=for-the-badge&logo=vercel&logoColor=white)](https://studyai256.vercel.app/)
 
 </td>
 </tr>
@@ -112,22 +101,21 @@ roshan = {
 <td width="50%" valign="top">
 
 ### 🏦 MSME CreditLens
-> Credit & loan analytics for MSME sector
+> MSME credit & loan analytics platform
 
-- Public CGTMSE & ECLGS data
-- 4 Power BI report pages · 9 Excel sheets
-- 18 automated Pytest tests
-- **Stack:** Python · MySQL star schema · Power BI · Excel · Pytest
+- Public CGTMSE & ECLGS datasets
+- 4 Power BI pages · 9 Excel sheets · 18 Pytest tests
+- **Stack:** Python · MySQL star schema · Power BI · Excel
 
 </td>
 <td width="50%" valign="top">
 
-### 🏥 HospAI *(Hackathon)*
+### 🏥 HospAI &nbsp;*(SYRUS 7.0 Hackathon)*
 > Hospital operational bottleneck analysis
 
-- Participated in SYRUS 7.0 college hackathon
 - Dataset curation & BI dashboard development
 - Identified operational inefficiency patterns
+- **Stack:** Python · Analytics · Dashboarding
 
 </td>
 </tr>
@@ -138,22 +126,22 @@ roshan = {
 ## 💼 Experience
 
 <details>
-<summary><b>🔍 CodeAlpha — Data Analyst Intern (Virtual)</b> &nbsp;|&nbsp; Jun–Jul 2026</summary>
+<summary><b>🔍 CodeAlpha — Data Analyst Intern (Virtual)</b> &nbsp;·&nbsp; Jun–Jul 2026</summary>
 <br/>
 
-- Web scraping & automated data collection pipelines
+- Automated web scraping & data collection pipelines
 - Data cleaning and exploratory data analysis (EDA)
 - Sentiment analysis and business insight visualisation
 
 </details>
 
 <details>
-<summary><b>📈 XYLOFY AI — Data Science Intern (Virtual)</b> &nbsp;|&nbsp; Jun–Jul 2026</summary>
+<summary><b>📈 XYLOFY AI — Data Science Intern (Virtual)</b> &nbsp;·&nbsp; Jun–Jul 2026</summary>
 <br/>
 
 - Data preprocessing and feature engineering
-- Evaluated sales forecasting models (SARIMA · Prophet · XGBoost)
-- Delivered model performance reports for business review
+- Evaluated sales forecasting models — SARIMA · Prophet · XGBoost
+- Delivered model performance reports for business stakeholders
 
 </details>
 
@@ -161,13 +149,13 @@ roshan = {
 
 ## 🎓 Education & Certifications
 
-**B.E. Artificial Intelligence and Data Science** — VESIT, Mumbai &nbsp;|&nbsp; 2023–2027 &nbsp;|&nbsp; **CGPA: 8.10 / 10**
+**B.E. Artificial Intelligence and Data Science** &nbsp;·&nbsp; VESIT, Mumbai &nbsp;·&nbsp; 2023–2027 &nbsp;·&nbsp; **CGPA 8.10 / 10**
 
 <div align="center">
 
-[![AWS Cloud Foundations](https://img.shields.io/badge/AWS%20Cloud%20Foundations-232F3E?style=for-the-badge&logo=amazonaws&logoColor=white)](https://www.credly.com/earner/earned/badge/eb4c16d3-edc9-4092-beff-3f13625a9538)
-[![AWS Generative AI](https://img.shields.io/badge/AWS%20Generative%20AI%20Foundations-FF9900?style=for-the-badge&logo=amazonaws&logoColor=white)](https://www.credly.com/earner/earned/badge/ece0744d-4ebe-432b-8554-ae6842318614)
-[![NVIDIA DLI](https://img.shields.io/badge/NVIDIA%20DLI%20Deep%20Learning-76B900?style=for-the-badge&logo=nvidia&logoColor=white)](https://learn.nvidia.com/certificates?id=23naSj4uQs2IG3I7-jMVpA)
+[![AWS Cloud Foundations](https://img.shields.io/badge/AWS_Cloud_Foundations-232F3E?style=for-the-badge&logo=amazonaws&logoColor=white)](https://www.credly.com/earner/earned/badge/eb4c16d3-edc9-4092-beff-3f13625a9538)
+[![AWS Generative AI](https://img.shields.io/badge/AWS_Generative_AI_Foundations-FF9900?style=for-the-badge&logo=amazonaws&logoColor=black)](https://www.credly.com/earner/earned/badge/ece0744d-4ebe-432b-8554-ae6842318614)
+[![NVIDIA DLI](https://img.shields.io/badge/NVIDIA_DLI_Deep_Learning-76B900?style=for-the-badge&logo=nvidia&logoColor=white)](https://learn.nvidia.com/certificates?id=23naSj4uQs2IG3I7-jMVpA)
 
 </div>
 
@@ -177,17 +165,19 @@ roshan = {
 
 <div align="center">
 
-<img src="https://github-readme-stats.vercel.app/api?username=themanroshan&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true&count_private=true" height="170"/>
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=themanroshan&theme=tokyonight" width="100%"/>
+
+<br/>
+
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=themanroshan&theme=tokyonight" width="32%"/>
 &nbsp;
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=themanroshan&layout=compact&theme=tokyonight&hide_border=true&langs_count=8" height="170"/>
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=themanroshan&theme=tokyonight" width="32%"/>
+&nbsp;
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=themanroshan&theme=tokyonight" width="32%"/>
 
 <br/>
 
-![GitHub Streak](https://streak-stats.demolab.com?user=themanroshan&theme=tokyonight&hide_border=true)
-
-<br/>
-
-![Activity Graph](https://github-readme-activity-graph.vercel.app/graph?username=themanroshan&theme=tokyo-night&hide_border=true&area=true)
+[![GitHub Streak](https://streak-stats.demolab.com?user=themanroshan&theme=tokyonight&hide_border=true&border_radius=8&date_format=j%20M%5B%20Y%5D)](https://git.io/streak-stats)
 
 </div>
 
@@ -195,8 +185,8 @@ roshan = {
 
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:6366f1,100:0e7490&height=120&section=footer" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0e7490,50:1a1f2e,100:0d1117&height=130&section=footer" width="100%"/>
 
-*Built with curiosity. Powered by data. Always iterating.*
+**`< Built with curiosity · Powered by data · Always iterating />`**
 
 </div>
