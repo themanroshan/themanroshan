@@ -28,12 +28,11 @@ Current Focus: Building production-ready AI systems and data infrastructure
 Expertise: Data Engineering • Analytics • Applied AI • Business Intelligence
 Education: B.E. Artificial Intelligence & Data Science — VESIT Mumbai | **CGPA 8.10/10** | 2023–2027
 ```
+I turn raw data into **strategic business insights** and build **AI-powered solutions** that solve real problems. My work ranges from creating **interactive analytics dashboards** and performing **deep-dive analysis** to developing **intelligent applications** using LLMs and RAG — think sales intelligence platforms, credit analytics systems, and document Q&A tools.
 
-I'm an AI and Data Science engineer specializing in building **end-to-end data solutions** — from ETL pipelines and real-time analytics dashboards to **production AI applications** powered by LLMs, RAG, and forecasting models. I transform raw data into actionable intelligence that drives business decisions.
+I leverage **SQL, Python, and Power BI** for data analysis and visualization, **Pandas and Excel** for business reporting, and **LLMs with RAG** for building smart applications. Every project focuses on delivering measurable business impact.
 
-My work spans **data engineering** (MySQL, MongoDB, Supabase), **analytics** (Power BI, Plotly, Pandas), and **applied AI** (retrieval-augmented generation, time-series forecasting, NLP). I prioritize clean architecture, automated testing, and systems that scale.
-
-**Currently exploring:** Advanced RAG architectures • Multi-agent LLM systems • Real-time streaming analytics
+**Currently exploring:** Advanced retrieval systems • Predictive modeling • AI-driven business analytics
 ---
 
 <div align="center">
