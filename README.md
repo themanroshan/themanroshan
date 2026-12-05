@@ -1,8 +1,8 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:090c10,100:0e7490&height=200&section=header&text=Roshan+Manjal&fontSize=52&fontColor=58d6f5&fontAlignY=42&desc=AI+%26+Data+Science+%7C+Analytics+%7C+AI+Applications&descAlignY=62&descSize=16&descColor=8b9db0&animation=fadeIn" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&amp;color=0:090c10,100:0e7490&amp;height=200&amp;section=header&amp;text=Roshan+Manjal&amp;fontSize=52&amp;fontColor=58d6f5&amp;fontAlignY=42&amp;desc=AI+%26+Data+Science+%7C+Analytics+%7C+AI+Applications&amp;descAlignY=62&amp;descSize=16&amp;descColor=8b9db0&amp;animation=fadeIn" width="100%"/>
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=20&duration=2800&pause=900&color=58D6F5&center=true&vCenter=true&width=620&lines=AI+%26+Data+Science+Undergrad+%40+VESIT+Mumbai;Data+Analytics+%7C+BI+%7C+AI+Applications;RAG+%7C+LLMs+%7C+Forecasting+%7C+Dashboards;Turning+raw+data+into+real+decisions)](https://git.io/typing-svg)
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=JetBrains+Mono&amp;size=20&amp;duration=2800&amp;pause=900&amp;color=58D6F5&amp;center=true&amp;vCenter=true&amp;width=620&amp;lines=AI+%26+Data+Science+Undergrad+%40+VESIT+Mumbai;Data+Analytics+%7C+BI+%7C+AI+Applications;RAG+%7C+LLMs+%7C+Forecasting+%7C+Dashboards;Turning+raw+data+into+real+decisions)](https://git.io/typing-svg)
 
 <br/>
 
@@ -17,21 +17,19 @@
 
 ---
 
-## About Me
+## 👤 About Me
 
-```python
-roshan = {
-    "degree"    : "B.E. Artificial Intelligence & Data Science — VESIT Mumbai (2023–2027)",
-    "cgpa"      : 8.10,
-    "focus"     : ["Data Analytics", "Business Intelligence", "AI Applications"],
-    "building"  : "data pipelines · dashboards · AI-powered tools",
-    "mantra"    : "Reproducible workflows. Clear insights. Real impact."
-}
-```
+<img src="https://capsule-render.vercel.app/api?type=rect&amp;color=0:090c10,100:0d1f2d&amp;height=140&amp;text=B.E.+Artificial+Intelligence+%26+Data+Science&amp;fontSize=22&amp;fontColor=58d6f5&amp;fontAlignY=38&amp;desc=VESIT+Mumbai+%7C+2023-2027+%7C+CGPA+8.10+%2F+10&amp;descAlignY=65&amp;descSize=15&amp;descColor=8b9db0" width="100%"/>
+
+<br/>
+
+Building at the intersection of **data engineering**, **analytics** and **applied AI** — from raw pipelines to production dashboards and LLM-powered applications. I care about reproducible work, clean architecture and results that are actually usable by real people.
+
+Currently exploring: `RAG systems` · `forecasting models` · `business intelligence at scale`
 
 ---
 
-## Tech Stack
+## 🛠 Tech Stack
 
 **Languages & Query**
 
@@ -51,10 +49,11 @@ roshan = {
 **AI / ML**
 
 ![LLMs](https://img.shields.io/badge/LLMs-090c10?style=for-the-badge&logo=openai&logoColor=58d6f5)
-![RAG](https://img.shields.io/badge/RAG-090c10?style=for-the-badge&logo=semantic--web&logoColor=6366f1)
-![Groq](https://img.shields.io/badge/Groq_API-090c10?style=for-the-badge&logo=groq&logoColor=F55036)
+![RAG](https://img.shields.io/badge/RAG-090c10?style=for-the-badge&logo=&logoColor=6366f1)
+![Groq](https://img.shields.io/badge/Groq_API-090c10?style=for-the-badge&logo=&logoColor=F55036)
 ![XGBoost](https://img.shields.io/badge/XGBoost-090c10?style=for-the-badge&logo=python&logoColor=189AB4)
 ![Prophet](https://img.shields.io/badge/Prophet-090c10?style=for-the-badge&logo=python&logoColor=58d6f5)
+![SARIMA](https://img.shields.io/badge/SARIMA-090c10?style=for-the-badge&logo=python&logoColor=8b9db0)
 
 **Databases**
 
@@ -72,83 +71,102 @@ roshan = {
 
 ---
 
-## Projects
+## 🚀 Projects
+
+<img src="https://capsule-render.vercel.app/api?type=rect&amp;color=0:090c10,100:0d1f2d&amp;height=4" width="100%"/>
 
 ### RetailPulse &nbsp;·&nbsp; Sales Intelligence Dashboard
 
-> End-to-end retail analytics pipeline with an interactive Streamlit dashboard. Covers sales trends, profitability and discount analysis across 10,000 synthetic transactions.
+End-to-end retail analytics pipeline with an interactive Streamlit dashboard. Covers sales trends, profitability and discount analysis across 10,000 synthetic transactions.
 
-`Python` `Pandas` `MySQL` `Streamlit` `Plotly`
+![Python](https://img.shields.io/badge/Python-090c10?style=flat-square&logo=python&logoColor=3776AB)
+![Pandas](https://img.shields.io/badge/Pandas-090c10?style=flat-square&logo=pandas&logoColor=150458)
+![MySQL](https://img.shields.io/badge/MySQL-090c10?style=flat-square&logo=mysql&logoColor=4479A1)
+![Streamlit](https://img.shields.io/badge/Streamlit-090c10?style=flat-square&logo=streamlit&logoColor=FF4B4B)
+![Plotly](https://img.shields.io/badge/Plotly-090c10?style=flat-square&logo=plotly&logoColor=3F4F75)
 
-[![GitHub](https://img.shields.io/badge/Source-161b22?style=for-the-badge&logo=github&logoColor=white)](https://github.com/themanroshan/Retail_Sales_Intelligence)
-[![Live](https://img.shields.io/badge/Live_Demo-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white)](https://retaisalesintelligence.streamlit.app/)
+[![Source](https://img.shields.io/badge/Source_Code-161b22?style=for-the-badge&logo=github&logoColor=white)](https://github.com/themanroshan/Retail_Sales_Intelligence)
+[![Demo](https://img.shields.io/badge/Live_Demo-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white)](https://retaisalesintelligence.streamlit.app/)
 
----
+<img src="https://capsule-render.vercel.app/api?type=rect&amp;color=0:090c10,100:0d1f2d&amp;height=4" width="100%"/>
 
 ### StudyAI Assistant &nbsp;·&nbsp; RAG Document Q&A
 
-> Collaborative document Q&A application powered by retrieval-augmented generation. Users upload documents; the system chunks, embeds and retrieves context to answer questions via Groq LLM.
+Collaborative document Q&A app powered by retrieval-augmented generation. Upload a document — the system chunks, embeds and retrieves context to answer questions via Groq LLM in real time.
 
-`Python` `MongoDB` `Groq API` `Embeddings` `RAG` `Vercel`
+![Python](https://img.shields.io/badge/Python-090c10?style=flat-square&logo=python&logoColor=3776AB)
+![MongoDB](https://img.shields.io/badge/MongoDB-090c10?style=flat-square&logo=mongodb&logoColor=47A248)
+![Groq](https://img.shields.io/badge/Groq_API-090c10?style=flat-square&logo=&logoColor=F55036)
+![RAG](https://img.shields.io/badge/RAG-090c10?style=flat-square&logo=&logoColor=6366f1)
+![Vercel](https://img.shields.io/badge/Vercel-090c10?style=flat-square&logo=vercel&logoColor=white)
 
-[![GitHub](https://img.shields.io/badge/Source-161b22?style=for-the-badge&logo=github&logoColor=white)](https://github.com/themanroshan/StudyAI_Assistant)
-[![Live](https://img.shields.io/badge/Live_Demo-000000?style=for-the-badge&logo=vercel&logoColor=white)](https://studyai256.vercel.app/)
+[![Source](https://img.shields.io/badge/Source_Code-161b22?style=for-the-badge&logo=github&logoColor=white)](https://github.com/themanroshan/StudyAI_Assistant)
+[![Demo](https://img.shields.io/badge/Live_Demo-000000?style=for-the-badge&logo=vercel&logoColor=white)](https://studyai256.vercel.app/)
 
----
+<img src="https://capsule-render.vercel.app/api?type=rect&amp;color=0:090c10,100:0d1f2d&amp;height=4" width="100%"/>
 
 ### MSME CreditLens &nbsp;·&nbsp; Credit Analytics Platform
 
-> Credit and loan analytics system built on public CGTMSE and ECLGS data. Delivers four Power BI report pages, nine Excel summary sheets and 18 automated Pytest tests for data quality validation.
+Credit and loan analytics system built on public CGTMSE and ECLGS data. Delivers four Power BI report pages, nine Excel summary sheets and 18 automated Pytest tests for data quality validation.
 
-`Python` `MySQL` `Power BI` `Excel` `Pytest`
+![Python](https://img.shields.io/badge/Python-090c10?style=flat-square&logo=python&logoColor=3776AB)
+![MySQL](https://img.shields.io/badge/MySQL-090c10?style=flat-square&logo=mysql&logoColor=4479A1)
+![Power BI](https://img.shields.io/badge/Power_BI-090c10?style=flat-square&logo=powerbi&logoColor=F2C811)
+![Excel](https://img.shields.io/badge/Excel-090c10?style=flat-square&logo=microsoftexcel&logoColor=217346)
+![Pytest](https://img.shields.io/badge/Pytest-090c10?style=flat-square&logo=pytest&logoColor=0A9EDC)
 
----
+<img src="https://capsule-render.vercel.app/api?type=rect&amp;color=0:090c10,100:0d1f2d&amp;height=4" width="100%"/>
 
-### HospAI &nbsp;·&nbsp; Hospital Ops Analysis &nbsp;*(SYRUS 7.0)*
+### HospAI &nbsp;·&nbsp; Hospital Ops Analysis &nbsp;·&nbsp; SYRUS 7.0
 
-> Hackathon project analysing operational bottlenecks in hospital workflows. Responsible for dataset curation and BI dashboard development.
+Hackathon project analysing operational bottlenecks in hospital workflows. Led dataset curation and BI dashboard development to surface inefficiency patterns.
 
-`Python` `Analytics` `Power BI`
-
----
-
-## Experience
-
-**CodeAlpha — Data Analyst Intern** &nbsp;·&nbsp; Virtual &nbsp;·&nbsp; Jun–Jul 2026
-
-Web scraping pipelines · EDA · Sentiment analysis · Visualisation
-
-**XYLOFY AI — Data Science Intern** &nbsp;·&nbsp; Virtual &nbsp;·&nbsp; Jun–Jul 2026
-
-Feature engineering · Sales forecasting model evaluation (SARIMA · Prophet · XGBoost)
+![Python](https://img.shields.io/badge/Python-090c10?style=flat-square&logo=python&logoColor=3776AB)
+![Power BI](https://img.shields.io/badge/Power_BI-090c10?style=flat-square&logo=powerbi&logoColor=F2C811)
 
 ---
 
-## Education & Certifications
+## 💼 Experience
 
-**B.E. Artificial Intelligence and Data Science** &nbsp;·&nbsp; VESIT, Mumbai &nbsp;·&nbsp; 2023–2027 &nbsp;·&nbsp; CGPA 8.10 / 10
+<img src="https://capsule-render.vercel.app/api?type=rect&amp;color=0:090c10,100:0d1f2d&amp;height=60&amp;text=CodeAlpha+%E2%80%94+Data+Analyst+Intern&amp;fontSize=18&amp;fontColor=58d6f5&amp;fontAlignY=55&amp;desc=Virtual+%7C+Jun-Jul+2026&amp;descSize=13&amp;descColor=8b9db0&amp;descAlignY=80" width="100%"/>
 
-[![AWS Cloud Foundations](https://img.shields.io/badge/AWS_Cloud_Foundations-232F3E?style=for-the-badge&logo=amazonaws&logoColor=white)](https://www.credly.com/earner/earned/badge/eb4c16d3-edc9-4092-beff-3f13625a9538)
-[![AWS Generative AI](https://img.shields.io/badge/AWS_Generative_AI-FF9900?style=for-the-badge&logo=amazonaws&logoColor=black)](https://www.credly.com/earner/earned/badge/ece0744d-4ebe-432b-8554-ae6842318614)
-[![NVIDIA DLI](https://img.shields.io/badge/NVIDIA_DLI_Deep_Learning-76B900?style=for-the-badge&logo=nvidia&logoColor=white)](https://learn.nvidia.com/certificates?id=23naSj4uQs2IG3I7-jMVpA)
-
----
-
-## GitHub Stats
-
-<div align="center">
-
-<img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=themanroshan&theme=tokyonight" width="100%"/>
-
-<img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=themanroshan&theme=tokyonight" width="31%"/>
-&nbsp;
-<img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=themanroshan&theme=tokyonight" width="31%"/>
-&nbsp;
-<img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=themanroshan&theme=tokyonight" width="31%"/>
+Web scraping pipelines · Data cleaning · EDA · Sentiment analysis · Business insight visualisation
 
 <br/>
 
-[![GitHub Streak](https://streak-stats.demolab.com?user=themanroshan&theme=tokyonight&hide_border=true&border_radius=6)](https://git.io/streak-stats)
+<img src="https://capsule-render.vercel.app/api?type=rect&amp;color=0:090c10,100:0d1f2d&amp;height=60&amp;text=XYLOFY+AI+%E2%80%94+Data+Science+Intern&amp;fontSize=18&amp;fontColor=58d6f5&amp;fontAlignY=55&amp;desc=Virtual+%7C+Jun-Jul+2026&amp;descSize=13&amp;descColor=8b9db0&amp;descAlignY=80" width="100%"/>
+
+Feature engineering · Preprocessing pipelines · Sales forecasting model evaluation (SARIMA · Prophet · XGBoost)
+
+---
+
+## 🎓 Education & Certifications
+
+<img src="https://capsule-render.vercel.app/api?type=rect&amp;color=0:090c10,100:0d1f2d&amp;height=60&amp;text=B.E.+AI+%26+Data+Science+%E2%80%94+VESIT+Mumbai&amp;fontSize=18&amp;fontColor=58d6f5&amp;fontAlignY=55&amp;desc=2023-2027+%7C+CGPA+8.10+%2F+10&amp;descSize=13&amp;descColor=8b9db0&amp;descAlignY=80" width="100%"/>
+
+<br/>
+
+[![AWS Cloud Foundations](https://img.shields.io/badge/AWS_Cloud_Foundations-090c10?style=for-the-badge&logo=amazonaws&logoColor=FF9900)](https://www.credly.com/earner/earned/badge/eb4c16d3-edc9-4092-beff-3f13625a9538)
+[![AWS Generative AI](https://img.shields.io/badge/AWS_Generative_AI_Foundations-090c10?style=for-the-badge&logo=amazonaws&logoColor=FF9900)](https://www.credly.com/earner/earned/badge/ece0744d-4ebe-432b-8554-ae6842318614)
+[![NVIDIA DLI](https://img.shields.io/badge/NVIDIA_DLI_Deep_Learning-090c10?style=for-the-badge&logo=nvidia&logoColor=76B900)](https://learn.nvidia.com/certificates?id=23naSj4uQs2IG3I7-jMVpA)
+
+---
+
+## 📊 GitHub Stats
+
+<div align="center">
+
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=themanroshan&amp;theme=tokyonight" width="100%"/>
+
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=themanroshan&amp;theme=tokyonight" width="31%"/>
+&nbsp;
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=themanroshan&amp;theme=tokyonight" width="31%"/>
+&nbsp;
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=themanroshan&amp;theme=tokyonight" width="31%"/>
+
+<br/>
+
+<img src="https://streak-stats.demolab.com?user=themanroshan&amp;theme=tokyonight&amp;hide_border=true&amp;border_radius=6" width="60%"/>
 
 </div>
 
@@ -156,6 +174,6 @@ Feature engineering · Sales forecasting model evaluation (SARIMA · Prophet · 
 
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0e7490,100:090c10&height=120&section=footer" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&amp;color=0:0e7490,100:090c10&amp;height=120&amp;section=footer" width="100%"/>
 
 </div>
