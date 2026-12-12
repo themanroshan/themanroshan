@@ -1,20 +1,19 @@
 
-<!-- PROFILE HEADER -->
+<!-- ================= PROFILE HEADER ================= -->
 
 <div align="center">
 
-# ROSHAN MANJAL
+<h1>ROSHAN MANJAL</h1>
 
-### Data Analytics | Business Intelligence | Artificial Intelligence
+<h3>Data Analytics | Business Intelligence | Artificial Intelligence</h3>
 
-**Data • Technology • Innovation • Problem-Solving**
+<p>Data • Technology • Innovation • Problem-Solving</p>
 
-<img src="./banner.png" width="100%" alt="Roshan Manjal | Data, Analytics and Artificial Intelligence" />
+<img src="./banner.png" width="100%" alt="Roshan Manjal" />
 
 <br/>
 
 ![Profile Views](https://komarev.com/ghpvc/?username=themanroshan&label=PROFILE%20VIEWS&color=0D9488&style=for-the-badge)
-![GitHub Followers](https://img.shields.io/github/followers/themanroshan?style=for-the-badge&logo=github&label=Followers&color=183453&labelColor=0B1222)
 ![GitHub Stars](https://img.shields.io/github/stars/themanroshan?style=for-the-badge&logo=github&label=Total%20Stars&color=0D9488&labelColor=0B1222)
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-183453?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/theroshanm/)
@@ -34,12 +33,11 @@ Society's Institute of Technology (VESIT), Mumbai, graduating in 2027.
 My interests include Data Analytics, Business Intelligence, Data Science,
 Machine Learning, Generative AI and technology-driven business solutions.
 
-Through academic projects and virtual internships, I have gained exposure
-to data analysis, visualization, database management, predictive modelling
-and artificial intelligence applications.
+Through academic projects and virtual internships, I have gained
+exposure to data analysis, visualization, database management,
+predictive modelling and artificial intelligence applications.
 
 - **Professional Interests:** Data, Analytics, AI and Technology
-- **Currently Learning:** Practical Python, SQL, Business Intelligence and Applied AI
 - **Open To:** Internships and graduate-level opportunities
 - **Location:** Mumbai, Maharashtra, India
 - **Work Preferences:** On-site, Hybrid and Remote
@@ -48,9 +46,6 @@ and artificial intelligence applications.
 ---
 
 ## Technical Skills & Technologies
-
-The following skills reflect my academic learning, project experience
-and internship exposure.
 
 ### Programming & Databases
 
@@ -72,7 +67,7 @@ and internship exposure.
 ![Google Sheets](https://img.shields.io/badge/Google_Sheets-183453?style=for-the-badge&logo=googlesheets&logoColor=2DD4BF)
 ![Tableau](https://img.shields.io/badge/Tableau_Basics-183453?style=for-the-badge)
 
-**Areas of Interest:**
+**Technical Areas:**
 
 Data Cleaning • Data Preprocessing • Exploratory Data Analysis •
 Data Visualization • Business Intelligence • Dashboard Development •
@@ -117,11 +112,12 @@ Reporting • Business Analytics
 
 **Financial Analytics | Credit & Lending Intelligence**
 
-An analytical project focused on MSME credit trends and lending patterns
-using publicly available MSME credit data and synthetic lending records.
+An analytical project focused on MSME credit trends and lending
+patterns using publicly available MSME credit data and synthetic
+lending records.
 
-Contributed to SQL-based analysis, Power BI dashboards and Excel reports
-to explore lending trends and financial insights.
+Contributed to SQL-based analysis, Power BI dashboards and Excel
+reports to explore lending trends and financial insights.
 
 **Tech Stack:** Python, SQL, MySQL, Power BI, Excel
 
@@ -133,8 +129,8 @@ to explore lending trends and financial insights.
 
 **Retail Analytics | Sales & Business Intelligence**
 
-An analytics project exploring synthetic retail transactions to understand
-sales trends, profitability and product performance.
+An analytics project exploring synthetic retail transactions to
+understand sales trends, profitability and product performance.
 
 Contributed to data analysis, analytical dashboards and reporting.
 
@@ -170,8 +166,8 @@ information retrieval and large language model responses.
 A collaborative academic project exploring generative AI applications
 for visual marketing.
 
-Contributed to dataset preparation and publication on Zenodo, workflow
-planning and AI-assisted frontend development.
+Contributed to dataset preparation and publication on Zenodo,
+workflow planning and AI-assisted frontend development.
 
 **Tech Stack:** Generative AI, Python, Next.js, Supabase
 
@@ -187,8 +183,8 @@ SYRUS 7.0 Hackathon at VESIT.
 The project explored hospital operations, patient flow, waiting times
 and potential operational bottlenecks.
 
-Contributed to dataset identification, evaluation and dashboard-related
-activities.
+Contributed to dataset identification, evaluation and
+dashboard-related activities.
 
 **Focus:** Healthcare Analytics, Data Visualization, Predictive Analytics
 
@@ -196,31 +192,29 @@ activities.
 
 ## Internship Experience
 
-| Organization | Role | Duration |
-|:---|:---|:---|
-| CodeAlpha | Data Analytics Intern (Virtual) | June – July 2026 |
-| XYlofy AI | Data Science Intern (Virtual) | June – July 2026 |
-
 ### CodeAlpha — Data Analytics Intern
 
-- Data cleaning and preprocessing
-- Exploratory data analysis
-- Visualization using Matplotlib and Seaborn
-- Analytical findings and documentation
+**June 2026 – July 2026 | Virtual Internship**
+
+- Data cleaning and preprocessing using Python.
+- Exploratory data analysis using Pandas and NumPy.
+- Data visualization using Matplotlib and Seaborn.
+- Analytical findings and workflow documentation.
 
 ### XYlofy AI — Data Science Intern
 
-- Data preprocessing and exploratory analysis
-- Machine learning assignments
-- Sales forecasting and demand intelligence
-- House price prediction
-- Workflow documentation
+**June 2026 – July 2026 | Virtual Internship**
+
+- Data preprocessing and exploratory data analysis.
+- Machine learning and predictive modelling assignments.
+- Sales forecasting and demand intelligence.
+- House price prediction and workflow documentation.
 
 ---
 
-## Certifications & Learning
+## Certifications & Credentials
 
-| Certification / Program | Organization |
+| Certification / Program | Issuing Organization |
 |:---|:---|
 | Cloud Foundations | AWS Academy |
 | Cloud Developing | AWS Academy |
@@ -234,72 +228,32 @@ activities.
 
 <div align="center">
 
-<img width="49%" src="https://github-stats-extended.vercel.app/api?username=themanroshan&show_icons=true&include_all_commits=true&hide_rank=true&bg_color=0B1222&title_color=2DD4BF&text_color=F8FAFC&icon_color=2DD4BF&border_color=183453" alt="Roshan Manjal GitHub Statistics" />
+<img width="380" src="https://github-stats-extended.vercel.app/api?username=themanroshan&show_icons=true&include_all_commits=true&hide_rank=true&bg_color=0B1222&title_color=2DD4BF&text_color=F8FAFC&icon_color=2DD4BF&border_color=183453" alt="GitHub Statistics" />
 
-<img width="49%" src="https://github-stats-extended.vercel.app/api/top-langs/?username=themanroshan&layout=compact&langs_count=8&bg_color=0B1222&title_color=2DD4BF&text_color=F8FAFC&border_color=183453" alt="Most Used Languages" />
-
-</div>
-
----
-
-## Contribution Streak
-
-<div align="center">
-
-<img width="100%" src="https://streak-stats.demolab.com/?user=themanroshan&background=0B1222&border=183453&stroke=183453&ring=2DD4BF&fire=2DD4BF&currStreakNum=F8FAFC&sideNums=F8FAFC&currStreakLabel=2DD4BF&sideLabels=2DD4BF&dates=CBD5E1" alt="GitHub Total Contributions, Current Streak and Longest Streak" />
+<img width="300" src="https://github-stats-extended.vercel.app/api/top-langs/?username=themanroshan&layout=compact&langs_count=8&bg_color=0B1222&title_color=2DD4BF&text_color=F8FAFC&border_color=183453" alt="Most Used Languages" />
 
 </div>
 
----
-
-## Contribution Calendar & All-Time Activity
+### Contribution Streak
 
 <div align="center">
 
-<img width="100%" src="https://gitshine.com/card/themanroshan?theme=dark" alt="GitHub Contribution Calendar, All-Time Contributions, Longest Streak and Activity" />
+<img width="540" src="https://streak-stats.demolab.com/?user=themanroshan&background=0B1222&border=183453&stroke=183453&ring=2DD4BF&fire=2DD4BF&currStreakNum=F8FAFC&sideNums=F8FAFC&currStreakLabel=2DD4BF&sideLabels=2DD4BF&dates=CBD5E1" alt="Total Contributions, Current Streak and Longest Streak" />
 
 </div>
 
----
-
-## GitHub Contribution Activity Graph
+### Contribution Calendar & All-Time Activity
 
 <div align="center">
 
-<img width="100%" src="https://gitshine.com/graph?username=themanroshan&bg_color=0B1222&color=F8FAFC&title_color=2DD4BF&line=2DD4BF&point=F8FAFC&area=true&area_color=0D9488&hide_border=true&days=31&custom_title=GitHub%20Contribution%20Activity" alt="GitHub Contribution Activity Graph" />
+<img width="680" src="https://gitshine.com/card/themanroshan?theme=dark" alt="GitHub Contribution Calendar and All-Time Activity" />
 
 </div>
 
----
-
-## Current Focus
-
-- Strengthening practical Python and SQL skills
-- Developing business intelligence dashboards
-- Exploring data-driven business problem-solving
-- Understanding machine learning and generative AI workflows
-- Improving project documentation and reproducibility
-- Building a professional technical portfolio
-
----
-
-## Connect With Me
+### Contribution Activity Graph
 
 <div align="center">
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Roshan_Manjal-183453?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/theroshanm/)
-
-[![HackerRank](https://img.shields.io/badge/HackerRank-theengineerboy-0D9488?style=for-the-badge&logo=hackerrank&logoColor=white)](https://www.hackerrank.com/profile/theengineerboy)
-
-[![GitHub](https://img.shields.io/badge/GitHub-themanroshan-183453?style=for-the-badge&logo=github&logoColor=white)](https://github.com/themanroshan)
-
----
-
-**Data • Analytics • Artificial Intelligence • Technology**
-
-*Learning continuously. Building meaningful projects.
-Solving problems through data and technology.*
-
-![Footer](https://img.shields.io/badge/ROSHAN_MANJAL-Professional_Portfolio-0D9488?style=for-the-badge&labelColor=0B1222)
+<img width="680" src="https://gitshine.com/graph?username=themanroshan&bg_color=0B1222&color=F8FAFC&title_color=2DD4BF&line=2DD4BF&point=F8FAFC&area=true&area_color=0D9488&hide_border=true&days=31&custom_title=GitHub%20Contribution%20Activity" alt="GitHub Contribution Activity Graph" />
 
 </div>
