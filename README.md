@@ -3,7 +3,11 @@
 
 <div align="center">
 
+<h1>ROSHAN MANJAL</h1>
 
+<h3>Data Analytics | Business Intelligence | Artificial Intelligence</h3>
+
+<p>Data • Technology • Innovation • Problem-Solving</p>
 
 <img src="./banner.png" width="100%" alt="Roshan Manjal" />
 
