@@ -1,69 +1,72 @@
 
-<!-- ================= PROFILE HEADER ================= -->
+<!-- ================================================== -->
+<!--                    PROFILE HEADER                  -->
+<!-- ================================================== -->
 
 <div align="center">
 
-<h1>ROSHAN MANJAL</h1>
+<img src="./banner.svg" width="100%" alt="Roshan Manjal | VESIT | B.E. AI & DS | 2027" />
 
-<h3>Data Analytics | Business Intelligence | Artificial Intelligence</h3>
+<br/><br/>
 
-<p>Data • Technology • Innovation • Problem-Solving</p>
+![Profile Views](https://komarev.com/ghpvc/?username=themanroshan&label=PROFILE%20VIEWS&color=315B96&style=for-the-badge)
+![GitHub Stars](https://img.shields.io/github/stars/themanroshan?style=for-the-badge&logo=github&logoColor=white&label=TOTAL%20STARS&color=315B96&labelColor=161B22)
 
-![Profile Views](https://komarev.com/ghpvc/?username=themanroshan&label=PROFILE%20VIEWS&color=2563EB&style=for-the-badge)
-![GitHub Stars](https://img.shields.io/github/stars/themanroshan?style=for-the-badge&logo=github&label=Total%20Stars&color=2563EB&labelColor=173F8A)
+<br/>
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-2563EB?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/theroshanm/)
-[![HackerRank](https://img.shields.io/badge/HackerRank-Profile-2563EB?style=for-the-badge&logo=hackerrank&logoColor=white)](https://www.hackerrank.com/profile/theengineerboy)
-[![GitHub](https://img.shields.io/badge/GitHub-Repositories-173F8A?style=for-the-badge&logo=github&logoColor=white)](https://github.com/themanroshan?tab=repositories)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-315B96?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/theroshanm/)
+[![HackerRank](https://img.shields.io/badge/HackerRank-315B96?style=for-the-badge&logo=hackerrank&logoColor=white)](https://www.hackerrank.com/profile/theengineerboy)
+[![GitHub](https://img.shields.io/badge/Repositories-315B96?style=for-the-badge&logo=github&logoColor=white)](https://github.com/themanroshan?tab=repositories)
 
 </div>
 
 ---
 
+<!-- ================================================== -->
+<!--                      ABOUT ME                      -->
+<!-- ================================================== -->
+
 ## About Me
 
-I am Roshan Manjal, a final-year undergraduate student pursuing
-Artificial Intelligence and Data Science at Vivekanand Education
+I am a final-year undergraduate student pursuing a Bachelor of Engineering
+in Artificial Intelligence and Data Science at Vivekanand Education
 Society's Institute of Technology (VESIT), Mumbai, graduating in 2027.
 
 My interests include Data Analytics, Business Intelligence, Data Science,
 Machine Learning, Generative AI and technology-driven business solutions.
 
-Through academic projects and virtual internships, I have gained
-exposure to data analysis, visualization, database management,
-predictive modelling and artificial intelligence applications.
-
-- **Professional Interests:** Data, Analytics, AI and Technology
-- **Open To:** Internships and graduate-level opportunities
-- **Location:** Mumbai, Maharashtra, India
-- **Work Preferences:** On-site, Hybrid and Remote
-- **Relocation:** Open to suitable opportunities across India
+Through academic projects and virtual internships, I have gained exposure
+to data analysis, visualization, database management, predictive modelling
+and artificial intelligence applications.
 
 ---
+
+<!-- ================================================== -->
+<!--                  TECHNICAL SKILLS                  -->
+<!-- ================================================== -->
 
 ## Technical Skills & Technologies
 
 ### Programming & Databases
 
-![Python](https://img.shields.io/badge/Python-2563EB?style=for-the-badge&logo=python&logoColor=white)
-![SQL](https://img.shields.io/badge/SQL-2563EB?style=for-the-badge)
-![MySQL](https://img.shields.io/badge/MySQL-2563EB?style=for-the-badge&logo=mysql&logoColor=white)
-![MongoDB](https://img.shields.io/badge/MongoDB-2563EB?style=for-the-badge&logo=mongodb&logoColor=white)
-![Supabase](https://img.shields.io/badge/Supabase-2563EB?style=for-the-badge&logo=supabase&logoColor=white)
-![Java](https://img.shields.io/badge/Java_Basics-2563EB?style=for-the-badge)
+![Python](https://img.shields.io/badge/Python-253E60?style=for-the-badge&logo=python&logoColor=white)
+![SQL](https://img.shields.io/badge/SQL-253E60?style=for-the-badge)
+![MySQL](https://img.shields.io/badge/MySQL-253E60?style=for-the-badge&logo=mysql&logoColor=white)
+![Supabase](https://img.shields.io/badge/Supabase-253E60?style=for-the-badge&logo=supabase&logoColor=white)
+![Java](https://img.shields.io/badge/Java_Basics-253E60?style=for-the-badge)
 
 ### Data Analytics & Business Intelligence
 
-![Excel](https://img.shields.io/badge/Microsoft_Excel-2563EB?style=for-the-badge)
-![Power BI](https://img.shields.io/badge/Power_BI-2563EB?style=for-the-badge)
-![Pandas](https://img.shields.io/badge/Pandas-2563EB?style=for-the-badge&logo=pandas&logoColor=white)
-![NumPy](https://img.shields.io/badge/NumPy-2563EB?style=for-the-badge&logo=numpy&logoColor=white)
-![Matplotlib](https://img.shields.io/badge/Matplotlib-2563EB?style=for-the-badge)
-![Seaborn](https://img.shields.io/badge/Seaborn-2563EB?style=for-the-badge)
-![Google Sheets](https://img.shields.io/badge/Google_Sheets-2563EB?style=for-the-badge&logo=googlesheets&logoColor=white)
-![Tableau](https://img.shields.io/badge/Tableau_Basics-2563EB?style=for-the-badge)
+![Excel](https://img.shields.io/badge/Microsoft_Excel-253E60?style=for-the-badge)
+![Power BI](https://img.shields.io/badge/Power_BI-253E60?style=for-the-badge)
+![Pandas](https://img.shields.io/badge/Pandas-253E60?style=for-the-badge&logo=pandas&logoColor=white)
+![NumPy](https://img.shields.io/badge/NumPy-253E60?style=for-the-badge&logo=numpy&logoColor=white)
+![Matplotlib](https://img.shields.io/badge/Matplotlib-253E60?style=for-the-badge)
+![Seaborn](https://img.shields.io/badge/Seaborn-253E60?style=for-the-badge)
+![Google Sheets](https://img.shields.io/badge/Google_Sheets-253E60?style=for-the-badge&logo=googlesheets&logoColor=white)
+![Tableau](https://img.shields.io/badge/Tableau_Basics-253E60?style=for-the-badge)
 
-**Technical Areas:**
+**Technical Areas**
 
 Data Cleaning • Data Preprocessing • Exploratory Data Analysis •
 Data Visualization • Business Intelligence • Dashboard Development •
@@ -71,36 +74,40 @@ Reporting • Business Analytics
 
 ### Artificial Intelligence & Machine Learning
 
-![Artificial Intelligence](https://img.shields.io/badge/Artificial_Intelligence-2563EB?style=for-the-badge)
-![Machine Learning](https://img.shields.io/badge/Machine_Learning-2563EB?style=for-the-badge)
-![Deep Learning](https://img.shields.io/badge/Deep_Learning-2563EB?style=for-the-badge)
-![Generative AI](https://img.shields.io/badge/Generative_AI-2563EB?style=for-the-badge)
-![Scikit Learn](https://img.shields.io/badge/Scikit--learn-2563EB?style=for-the-badge&logo=scikitlearn&logoColor=white)
-![LLM](https://img.shields.io/badge/Large_Language_Models-2563EB?style=for-the-badge)
-![RAG](https://img.shields.io/badge/RAG-2563EB?style=for-the-badge)
-![Groq API](https://img.shields.io/badge/Groq_API-2563EB?style=for-the-badge)
-![Prompt Engineering](https://img.shields.io/badge/Prompt_Engineering-2563EB?style=for-the-badge)
+![AI](https://img.shields.io/badge/Artificial_Intelligence-253E60?style=for-the-badge)
+![ML](https://img.shields.io/badge/Machine_Learning-253E60?style=for-the-badge)
+![DL](https://img.shields.io/badge/Deep_Learning-253E60?style=for-the-badge)
+![GenAI](https://img.shields.io/badge/Generative_AI-253E60?style=for-the-badge)
+![Scikit Learn](https://img.shields.io/badge/Scikit--learn-253E60?style=for-the-badge&logo=scikitlearn&logoColor=white)
+![LLM](https://img.shields.io/badge/Large_Language_Models-253E60?style=for-the-badge)
+![RAG](https://img.shields.io/badge/RAG-253E60?style=for-the-badge)
+![Groq API](https://img.shields.io/badge/Groq_API-253E60?style=for-the-badge)
+![Prompt Engineering](https://img.shields.io/badge/Prompt_Engineering-253E60?style=for-the-badge)
 
 ### Development Tools & Platforms
 
-![Git](https://img.shields.io/badge/Git-2563EB?style=for-the-badge&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-2563EB?style=for-the-badge&logo=github&logoColor=white)
-![VS Code](https://img.shields.io/badge/VS_Code-2563EB?style=for-the-badge)
-![Jupyter](https://img.shields.io/badge/Jupyter_Notebook-2563EB?style=for-the-badge&logo=jupyter&logoColor=white)
-![Google Colab](https://img.shields.io/badge/Google_Colab-2563EB?style=for-the-badge&logo=googlecolab&logoColor=white)
-![Streamlit](https://img.shields.io/badge/Streamlit-2563EB?style=for-the-badge&logo=streamlit&logoColor=white)
-![AWS](https://img.shields.io/badge/AWS_Foundations-2563EB?style=for-the-badge)
-![API Integration](https://img.shields.io/badge/API_Integration-2563EB?style=for-the-badge)
+![Git](https://img.shields.io/badge/Git-253E60?style=for-the-badge&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-253E60?style=for-the-badge&logo=github&logoColor=white)
+![VS Code](https://img.shields.io/badge/VS_Code-253E60?style=for-the-badge)
+![Jupyter](https://img.shields.io/badge/Jupyter_Notebook-253E60?style=for-the-badge&logo=jupyter&logoColor=white)
+![Google Colab](https://img.shields.io/badge/Google_Colab-253E60?style=for-the-badge&logo=googlecolab&logoColor=white)
+![Streamlit](https://img.shields.io/badge/Streamlit-253E60?style=for-the-badge&logo=streamlit&logoColor=white)
+![AWS](https://img.shields.io/badge/AWS_Foundations-253E60?style=for-the-badge)
+![API Integration](https://img.shields.io/badge/API_Integration-253E60?style=for-the-badge)
 
 ### Computer Science Fundamentals
 
-- Database Management Systems (DBMS)
-- Object-Oriented Programming (OOP)
-- Data Structures and Algorithms (DSA)
-- Operating Systems
-- Computer Networks
+![DBMS](https://img.shields.io/badge/DBMS-253E60?style=for-the-badge)
+![OOP](https://img.shields.io/badge/OOP-253E60?style=for-the-badge)
+![DSA](https://img.shields.io/badge/DSA-253E60?style=for-the-badge)
+![Operating Systems](https://img.shields.io/badge/Operating_Systems-253E60?style=for-the-badge)
+![Computer Networks](https://img.shields.io/badge/Computer_Networks-253E60?style=for-the-badge)
 
 ---
+
+<!-- ================================================== -->
+<!--                  FEATURED PROJECTS                 -->
+<!-- ================================================== -->
 
 ## Featured Projects
 
@@ -117,7 +124,7 @@ reports to explore lending trends and financial insights.
 
 **Tech Stack:** Python, SQL, MySQL, Power BI, Excel
 
-[![Repository](https://img.shields.io/badge/View_Repository-2563EB?style=for-the-badge&logo=github&logoColor=white)](https://github.com/themanroshan/MSME_CreditLens)
+[![Repository](https://img.shields.io/badge/View_Repository-315B96?style=for-the-badge&logo=github&logoColor=white)](https://github.com/themanroshan/MSME_CreditLens)
 
 ---
 
@@ -132,8 +139,8 @@ Contributed to data analysis, analytical dashboards and reporting.
 
 **Tech Stack:** Python, SQL, MySQL, Pandas, Streamlit
 
-[![Repository](https://img.shields.io/badge/View_Repository-2563EB?style=for-the-badge&logo=github&logoColor=white)](https://github.com/themanroshan/Retail_Sales_Intelligence)
-[![Live Demo](https://img.shields.io/badge/Live_Demo-173F8A?style=for-the-badge&logo=streamlit&logoColor=white)](https://retaisalesintelligence.streamlit.app/)
+[![Repository](https://img.shields.io/badge/View_Repository-315B96?style=for-the-badge&logo=github&logoColor=white)](https://github.com/themanroshan/Retail_Sales_Intelligence)
+[![Live Demo](https://img.shields.io/badge/Live_Demo-315B96?style=for-the-badge&logo=streamlit&logoColor=white)](https://retaisalesintelligence.streamlit.app/)
 
 ---
 
@@ -150,8 +157,8 @@ information retrieval and large language model responses.
 
 **Tech Stack:** Python, MongoDB, Groq API, LLMs, RAG
 
-[![Repository](https://img.shields.io/badge/View_Repository-2563EB?style=for-the-badge&logo=github&logoColor=white)](https://github.com/themanroshan/StudyAI_Assistant)
-[![Live Demo](https://img.shields.io/badge/Live_Demo-173F8A?style=for-the-badge&logo=vercel&logoColor=white)](https://studyai256.vercel.app/)
+[![Repository](https://img.shields.io/badge/View_Repository-315B96?style=for-the-badge&logo=github&logoColor=white)](https://github.com/themanroshan/StudyAI_Assistant)
+[![Live Demo](https://img.shields.io/badge/Live_Demo-315B96?style=for-the-badge&logo=vercel&logoColor=white)](https://studyai256.vercel.app/)
 
 ---
 
@@ -186,6 +193,10 @@ dashboard-related activities.
 
 ---
 
+<!-- ================================================== -->
+<!--                INTERNSHIP EXPERIENCE               -->
+<!-- ================================================== -->
+
 ## Internship Experience
 
 ### CodeAlpha — Data Analytics Intern
@@ -208,6 +219,10 @@ dashboard-related activities.
 
 ---
 
+<!-- ================================================== -->
+<!--                CERTIFICATIONS                      -->
+<!-- ================================================== -->
+
 ## Certifications & Credentials
 
 | Certification / Program | Issuing Organization |
@@ -220,13 +235,20 @@ dashboard-related activities.
 
 ---
 
+<!-- ================================================== -->
+<!--                   GITHUB ACTIVITY                  -->
+<!-- ================================================== -->
+
 ## GitHub Statistics
 
 <div align="center">
 
-<img width="380" src="https://github-stats-extended.vercel.app/api?username=themanroshan&show_icons=true&include_all_commits=true&hide_rank=true&bg_color=FFFFFF&title_color=173F8A&text_color=334155&icon_color=2563EB&border_color=D9E4F4" alt="GitHub Statistics" />
-
-<img width="300" src="https://github-stats-extended.vercel.app/api/top-langs/?username=themanroshan&layout=compact&langs_count=8&bg_color=FFFFFF&title_color=173F8A&text_color=334155&border_color=D9E4F4" alt="Most Used Languages" />
+<img width="52%"
+src="https://github-stats-extended.vercel.app/api?username=themanroshan&amp;show_icons=true&amp;include_all_commits=true&amp;hide_rank=true&amp;bg_color=0D1117&amp;title_color=8EADD6&amp;text_color=B8C5D6&amp;icon_color=5685C4&amp;border_color=25364D&amp;border_radius=10&amp;custom_title=GitHub%20Statistics"
+alt="GitHub Statistics" />
+<img width="43%"
+src="https://github-stats-extended.vercel.app/api/top-langs/?username=themanroshan&amp;layout=compact&amp;langs_count=6&amp;bg_color=0D1117&amp;title_color=8EADD6&amp;text_color=B8C5D6&amp;border_color=25364D&amp;border_radius=10"
+alt="Most Used Languages" />
 
 </div>
 
@@ -234,7 +256,9 @@ dashboard-related activities.
 
 <div align="center">
 
-<img width="540" src="https://streak-stats.demolab.com/?user=themanroshan&background=FFFFFF&border=D9E4F4&stroke=D9E4F4&ring=2563EB&fire=2563EB&currStreakNum=173F8A&sideNums=173F8A&currStreakLabel=2563EB&sideLabels=2563EB&dates=64748B" alt="Total Contributions, Current Streak and Longest Streak" />
+<img width="85%"
+src="https://streak-stats.demolab.com/?user=themanroshan&amp;background=0D1117&amp;border=25364D&amp;stroke=25364D&amp;ring=5685C4&amp;fire=5685C4&amp;currStreakNum=B8C5D6&amp;sideNums=B8C5D6&amp;currStreakLabel=8EADD6&amp;sideLabels=8EADD6&amp;dates=8297B5&amp;border_radius=10"
+alt="Total Contributions, Current Streak and Longest Streak" />
 
 </div>
 
@@ -242,7 +266,9 @@ dashboard-related activities.
 
 <div align="center">
 
-<img width="680" src="https://gitshine.com/card/themanroshan?theme=light" alt="GitHub Contribution Calendar and All-Time Activity" />
+<img width="95%"
+src="https://gitshine.com/card/themanroshan?theme=dark"
+alt="GitHub Contribution Calendar and All-Time Activity" />
 
 </div>
 
@@ -250,6 +276,8 @@ dashboard-related activities.
 
 <div align="center">
 
-<img width="680" src="https://gitshine.com/graph?username=themanroshan&bg_color=FFFFFF&color=334155&title_color=173F8A&line=2563EB&point=173F8A&area=true&area_color=DBEAFE&hide_border=false&days=31&custom_title=GitHub%20Contribution%20Activity" alt="GitHub Contribution Activity Graph" />
+<img width="95%"
+src="https://gitshine.com/graph?username=themanroshan&amp;bg_color=0D1117&amp;color=A1B9D8&amp;title_color=8EADD6&amp;line=5685C4&amp;point=8EADD6&amp;area=true&amp;area_color=182A43&amp;border_color=25364D&amp;hide_border=false&amp;days=31&amp;custom_title=Contribution%20Activity"
+alt="GitHub Contribution Activity Graph" />
 
 </div>
