@@ -1,253 +1,81 @@
-
-<!-- ================= PROFILE HEADER ================= -->
-
 <div align="center">
 
-<img src="./banner.png" width="100%" alt="Roshan Manjal" />
+# ROSHAN MANJAL
 
-<br/>
+### Data Analytics · Business Intelligence · Artificial Intelligence
 
-![Profile Views](https://komarev.com/ghpvc/?username=themanroshan&label=PROFILE%20VIEWS&color=0D9488&style=for-the-badge)
-![GitHub Stars](https://img.shields.io/github/stars/themanroshan?style=for-the-badge&logo=github&label=Total%20Stars&color=0D9488&labelColor=0B1222)
+B.E. in Artificial Intelligence and Data Science | VESIT, Mumbai | 2027
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-183453?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/theroshanm/)
-[![HackerRank](https://img.shields.io/badge/HackerRank-Profile-0D9488?style=for-the-badge&logo=hackerrank&logoColor=white)](https://www.hackerrank.com/profile/theengineerboy)
-[![GitHub](https://img.shields.io/badge/GitHub-Repositories-183453?style=for-the-badge&logo=github&logoColor=white)](https://github.com/themanroshan?tab=repositories)
+![Profile Views](https://komarev.com/ghpvc/?username=themanroshan&label=PROFILE%20VIEWS&color=2563EB&style=for-the-badge) ![GitHub Stars](https://img.shields.io/github/stars/themanroshan?style=for-the-badge&logo=github&logoColor=white&label=Total%20Stars&color=2563EB&labelColor=173F8A)
+
+[![Portfolio](https://img.shields.io/badge/Portfolio-2563EB?style=for-the-badge&logoColor=white&logo=githubpages)](https://themanroshan.github.io/roshan.com/) [![LinkedIn](https://img.shields.io/badge/LinkedIn-2563EB?style=for-the-badge&logoColor=white&logo=linkedin)](https://www.linkedin.com/in/theroshanm/) [![HackerRank](https://img.shields.io/badge/HackerRank-2563EB?style=for-the-badge&logoColor=white&logo=hackerrank)](https://www.hackerrank.com/profile/theengineerboy) [![Repositories](https://img.shields.io/badge/Repositories-2563EB?style=for-the-badge&logoColor=white&logo=github)](https://github.com/themanroshan?tab=repositories)
 
 </div>
 
----
+<!-- If you renamed the Pages repository, update the Portfolio URL above before committing. -->
 
 ## About Me
 
-I am Roshan Manjal, a final-year undergraduate student pursuing
-Artificial Intelligence and Data Science at Vivekanand Education
-Society's Institute of Technology (VESIT), Mumbai, graduating in 2027.
+Final-year Artificial Intelligence and Data Science undergraduate at Vivekanand Education Society’s Institute of Technology (VESIT), Mumbai, with academic project and virtual internship exposure to data analysis, business intelligence and AI applications. Familiar with Python, SQL, Excel and Power BI, with an interest in data-driven business problem-solving.
 
-My interests include Data Analytics, Business Intelligence, Data Science,
-Machine Learning, Generative AI and technology-driven business solutions.
+## Technical Skills
 
-Through academic projects and virtual internships, I have gained
-exposure to data analysis, visualization, database management,
-predictive modelling and artificial intelligence applications.
+**Programming & Databases**
 
-- **Professional Interests:** Data, Analytics, AI and Technology
-- **Open To:** Internships and graduate-level opportunities
-- **Location:** Mumbai, Maharashtra, India
-- **Work Preferences:** On-site, Hybrid and Remote
-- **Relocation:** Open to suitable opportunities across India
+![Python](https://img.shields.io/badge/Python-2563EB?style=flat-square&logoColor=white&logo=python) ![SQL](https://img.shields.io/badge/SQL-2563EB?style=flat-square&logoColor=white) ![MySQL](https://img.shields.io/badge/MySQL-2563EB?style=flat-square&logoColor=white&logo=mysql) ![Java (Basic)](https://img.shields.io/badge/Java%20%28Basic%29-2563EB?style=flat-square&logoColor=white) ![MongoDB](https://img.shields.io/badge/MongoDB-2563EB?style=flat-square&logoColor=white&logo=mongodb) ![Supabase](https://img.shields.io/badge/Supabase-2563EB?style=flat-square&logoColor=white&logo=supabase)
 
----
+**Data Analytics & Business Intelligence**
 
-## Technical Skills & Technologies
+![Microsoft Excel](https://img.shields.io/badge/Microsoft%20Excel-2563EB?style=flat-square&logoColor=white) ![Power BI](https://img.shields.io/badge/Power%20BI-2563EB?style=flat-square&logoColor=white) ![Pandas](https://img.shields.io/badge/Pandas-2563EB?style=flat-square&logoColor=white&logo=pandas) ![NumPy](https://img.shields.io/badge/NumPy-2563EB?style=flat-square&logoColor=white&logo=numpy) ![Matplotlib](https://img.shields.io/badge/Matplotlib-2563EB?style=flat-square&logoColor=white) ![Seaborn](https://img.shields.io/badge/Seaborn-2563EB?style=flat-square&logoColor=white) ![Google Sheets](https://img.shields.io/badge/Google%20Sheets-2563EB?style=flat-square&logoColor=white&logo=googlesheets)
 
-### Programming & Databases
+**AI & Data Science**
 
-![Python](https://img.shields.io/badge/Python-183453?style=for-the-badge&logo=python&logoColor=2DD4BF)
-![SQL](https://img.shields.io/badge/SQL-0D9488?style=for-the-badge)
-![MySQL](https://img.shields.io/badge/MySQL-183453?style=for-the-badge&logo=mysql&logoColor=2DD4BF)
-![MongoDB](https://img.shields.io/badge/MongoDB-183453?style=for-the-badge&logo=mongodb&logoColor=2DD4BF)
-![Supabase](https://img.shields.io/badge/Supabase-183453?style=for-the-badge&logo=supabase&logoColor=2DD4BF)
-![Java](https://img.shields.io/badge/Java_Basics-183453?style=for-the-badge)
+![Machine Learning](https://img.shields.io/badge/Machine%20Learning-2563EB?style=flat-square&logoColor=white) ![Deep Learning](https://img.shields.io/badge/Deep%20Learning-2563EB?style=flat-square&logoColor=white) ![Generative AI](https://img.shields.io/badge/Generative%20AI-2563EB?style=flat-square&logoColor=white) ![LLMs](https://img.shields.io/badge/LLMs-2563EB?style=flat-square&logoColor=white) ![RAG](https://img.shields.io/badge/RAG-2563EB?style=flat-square&logoColor=white) ![Scikit-learn](https://img.shields.io/badge/Scikit--learn-2563EB?style=flat-square&logoColor=white&logo=scikitlearn) ![Groq API](https://img.shields.io/badge/Groq%20API-2563EB?style=flat-square&logoColor=white)
 
-### Data Analytics & Business Intelligence
+**Tools & Fundamentals**
 
-![Excel](https://img.shields.io/badge/Microsoft_Excel-0D9488?style=for-the-badge)
-![Power BI](https://img.shields.io/badge/Power_BI-0D9488?style=for-the-badge)
-![Pandas](https://img.shields.io/badge/Pandas-183453?style=for-the-badge&logo=pandas&logoColor=white)
-![NumPy](https://img.shields.io/badge/NumPy-183453?style=for-the-badge&logo=numpy&logoColor=2DD4BF)
-![Matplotlib](https://img.shields.io/badge/Matplotlib-183453?style=for-the-badge)
-![Seaborn](https://img.shields.io/badge/Seaborn-183453?style=for-the-badge)
-![Google Sheets](https://img.shields.io/badge/Google_Sheets-183453?style=for-the-badge&logo=googlesheets&logoColor=2DD4BF)
-![Tableau](https://img.shields.io/badge/Tableau_Basics-183453?style=for-the-badge)
-
-**Technical Areas:**
-
-Data Cleaning • Data Preprocessing • Exploratory Data Analysis •
-Data Visualization • Business Intelligence • Dashboard Development •
-Reporting • Business Analytics
-
-### Artificial Intelligence & Machine Learning
-
-![Artificial Intelligence](https://img.shields.io/badge/Artificial_Intelligence-0D9488?style=for-the-badge)
-![Machine Learning](https://img.shields.io/badge/Machine_Learning-183453?style=for-the-badge)
-![Deep Learning](https://img.shields.io/badge/Deep_Learning-183453?style=for-the-badge)
-![Generative AI](https://img.shields.io/badge/Generative_AI-0D9488?style=for-the-badge)
-![Scikit Learn](https://img.shields.io/badge/Scikit--learn-183453?style=for-the-badge&logo=scikitlearn&logoColor=2DD4BF)
-![LLM](https://img.shields.io/badge/Large_Language_Models-183453?style=for-the-badge)
-![RAG](https://img.shields.io/badge/RAG-0D9488?style=for-the-badge)
-![Groq API](https://img.shields.io/badge/Groq_API-183453?style=for-the-badge)
-![Prompt Engineering](https://img.shields.io/badge/Prompt_Engineering-183453?style=for-the-badge)
-
-### Development Tools & Platforms
-
-![Git](https://img.shields.io/badge/Git-183453?style=for-the-badge&logo=git&logoColor=2DD4BF)
-![GitHub](https://img.shields.io/badge/GitHub-183453?style=for-the-badge&logo=github&logoColor=white)
-![VS Code](https://img.shields.io/badge/VS_Code-183453?style=for-the-badge)
-![Jupyter](https://img.shields.io/badge/Jupyter_Notebook-183453?style=for-the-badge&logo=jupyter&logoColor=2DD4BF)
-![Google Colab](https://img.shields.io/badge/Google_Colab-183453?style=for-the-badge&logo=googlecolab&logoColor=2DD4BF)
-![Streamlit](https://img.shields.io/badge/Streamlit-0D9488?style=for-the-badge&logo=streamlit&logoColor=white)
-![AWS](https://img.shields.io/badge/AWS_Foundations-183453?style=for-the-badge)
-![API Integration](https://img.shields.io/badge/API_Integration-183453?style=for-the-badge)
-
-### Computer Science Fundamentals
-
-- Database Management Systems (DBMS)
-- Object-Oriented Programming (OOP)
-- Data Structures and Algorithms (DSA)
-- Operating Systems
-- Computer Networks
-
----
+![GitHub](https://img.shields.io/badge/GitHub-2563EB?style=flat-square&logoColor=white&logo=github) ![Jupyter](https://img.shields.io/badge/Jupyter-2563EB?style=flat-square&logoColor=white&logo=jupyter) ![Google Colab](https://img.shields.io/badge/Google%20Colab-2563EB?style=flat-square&logoColor=white&logo=googlecolab) ![Streamlit](https://img.shields.io/badge/Streamlit-2563EB?style=flat-square&logoColor=white&logo=streamlit) ![DBMS](https://img.shields.io/badge/DBMS-2563EB?style=flat-square&logoColor=white) ![OOP](https://img.shields.io/badge/OOP-2563EB?style=flat-square&logoColor=white)
 
 ## Featured Projects
 
-### 01. MSME CreditLens
+| Project | Overview | Technology stack |
+| :--- | :--- | :--- |
+| **[MSME CreditLens](https://github.com/themanroshan/MSME_CreditLens)** | Credit and lending trends using public and synthetic data; contributed to SQL analysis and Power BI reporting. | Python, SQL, MySQL, Power BI, Excel |
+| **[RetailPulse](https://github.com/themanroshan/Retail_Sales_Intelligence)** | Retail sales, profitability and product performance analysis using synthetic transactions. | Python, SQL, MySQL, Pandas |
+| **[StudyAI Assistant](https://github.com/themanroshan/StudyAI_Assistant)** | Collaborative document-based Q&A, summaries and quizzes using RAG. | Python, MongoDB, Groq API, RAG |
+| **GoVisual AI** | Generative AI exploration for visual marketing; contributed to dataset preparation and frontend workflows. | Python, Next.js, Supabase, GenAI |
+| **HospAI** | Team hackathon prototype examining patient flow, waiting times and hospital operational bottlenecks. | Healthcare analytics, data visualization |
 
-**Financial Analytics | Credit & Lending Intelligence**
+## Explored Projects — AI-Assisted Coding
 
-An analytical project focused on MSME credit trends and lending
-patterns using publicly available MSME credit data and synthetic
-lending records.
-
-Contributed to SQL-based analysis, Power BI dashboards and Excel
-reports to explore lending trends and financial insights.
-
-**Tech Stack:** Python, SQL, MySQL, Power BI, Excel
-
-[![Repository](https://img.shields.io/badge/View_Repository-183453?style=for-the-badge&logo=github&logoColor=white)](https://github.com/themanroshan/MSME_CreditLens)
-
----
-
-### 02. RetailPulse
-
-**Retail Analytics | Sales & Business Intelligence**
-
-An analytics project exploring synthetic retail transactions to
-understand sales trends, profitability and product performance.
-
-Contributed to data analysis, analytical dashboards and reporting.
-
-**Tech Stack:** Python, SQL, MySQL, Pandas, Streamlit
-
-[![Repository](https://img.shields.io/badge/View_Repository-183453?style=for-the-badge&logo=github&logoColor=white)](https://github.com/themanroshan/Retail_Sales_Intelligence)
-[![Live Demo](https://img.shields.io/badge/Live_Demo-0D9488?style=for-the-badge&logo=streamlit&logoColor=white)](https://retaisalesintelligence.streamlit.app/)
-
----
-
-### 03. StudyAI Assistant
-
-**Generative AI | Retrieval-Augmented Generation | EdTech**
-
-A collaborative academic project focused on document-based question
-answering, summarization and quiz generation using Retrieval-Augmented
-Generation.
-
-The project integrates document processing, text chunking, embeddings,
-information retrieval and large language model responses.
-
-**Tech Stack:** Python, MongoDB, Groq API, LLMs, RAG
-
-[![Repository](https://img.shields.io/badge/View_Repository-183453?style=for-the-badge&logo=github&logoColor=white)](https://github.com/themanroshan/StudyAI_Assistant)
-[![Live Demo](https://img.shields.io/badge/Live_Demo-0D9488?style=for-the-badge&logo=vercel&logoColor=white)](https://studyai256.vercel.app/)
-
----
-
-### 04. GoVisual AI
-
-**Generative AI | Visual Marketing | Dataset Development**
-
-A collaborative academic project exploring generative AI applications
-for visual marketing.
-
-Contributed to dataset preparation and publication on Zenodo,
-workflow planning and AI-assisted frontend development.
-
-**Tech Stack:** Generative AI, Python, Next.js, Supabase
-
----
-
-### 05. HospAI
-
-**Healthcare Analytics | Predictive Intelligence | Hackathon**
-
-A team-based healthcare analytics prototype developed during the
-SYRUS 7.0 Hackathon at VESIT.
-
-The project explored hospital operations, patient flow, waiting times
-and potential operational bottlenecks.
-
-Contributed to dataset identification, evaluation and
-dashboard-related activities.
-
-**Focus:** Healthcare Analytics, Data Visualization, Predictive Analytics
-
----
+| Project | Overview | Technology stack |
+| :--- | :--- | :--- |
+| **[Arpita Enterprises](https://github.com/themanroshan/arpita.enterprises)** | AI-assisted business website exploration for an FMCG distributor. | React, Vite, Tailwind CSS |
+| **RoshanOS** | Personal project | — |
 
 ## Internship Experience
 
-### CodeAlpha — Data Analytics Intern
+| Organization | Role & period | Work |
+| :--- | :--- | :--- |
+| **CodeAlpha** | Data Analytics Intern (Virtual) · Jun–Jul 2026 | Data cleaning, exploratory analysis and visualization using Python, Pandas and Seaborn. |
+| **XYlofy AI** | Data Science Intern (Virtual) · Jun–Jul 2026 | Data preprocessing, sales forecasting and house price prediction assignments. |
 
-**June 2026 – July 2026 | Virtual Internship**
+## Technical Credentials
 
-- Data cleaning and preprocessing using Python.
-- Exploratory data analysis using Pandas and NumPy.
-- Data visualization using Matplotlib and Seaborn.
-- Analytical findings and workflow documentation.
+- AWS Academy — Cloud Foundations
+- AWS Academy — Cloud Developing
+- AWS Academy — Generative AI Foundations
+- NVIDIA DLI — Fundamentals of Deep Learning
 
-### XYlofy AI — Data Science Intern
-
-**June 2026 – July 2026 | Virtual Internship**
-
-- Data preprocessing and exploratory data analysis.
-- Machine learning and predictive modelling assignments.
-- Sales forecasting and demand intelligence.
-- House price prediction and workflow documentation.
-
----
-
-## Certifications & Credentials
-
-| Certification / Program | Issuing Organization |
-|:---|:---|
-| Cloud Foundations | AWS Academy |
-| Cloud Developing | AWS Academy |
-| Generative AI Foundations | AWS Academy |
-| Fundamentals of Deep Learning | NVIDIA DLI |
-| Data Analytics Job Simulation | Deloitte / Forage |
-
----
-
-## GitHub Statistics
+## GitHub Activity
 
 <div align="center">
 
-<img width="380" src="https://github-stats-extended.vercel.app/api?username=themanroshan&show_icons=true&include_all_commits=true&hide_rank=true&bg_color=0B1222&title_color=2DD4BF&text_color=F8FAFC&icon_color=2DD4BF&border_color=183453" alt="GitHub Statistics" />
+<img width="350" src="https://github-stats-extended.vercel.app/api?username=themanroshan&amp;show_icons=true&amp;include_all_commits=true&amp;hide_rank=true&amp;bg_color=FFFFFF&amp;title_color=173F8A&amp;text_color=132647&amp;icon_color=2563EB&amp;border_color=D9E4F4" alt="GitHub statistics" />
+<img width="270" src="https://github-stats-extended.vercel.app/api/top-langs/?username=themanroshan&amp;layout=compact&amp;langs_count=6&amp;bg_color=FFFFFF&amp;title_color=173F8A&amp;text_color=132647&amp;border_color=D9E4F4" alt="Most used languages" />
 
-<img width="300" src="https://github-stats-extended.vercel.app/api/top-langs/?username=themanroshan&layout=compact&langs_count=8&bg_color=0B1222&title_color=2DD4BF&text_color=F8FAFC&border_color=183453" alt="Most Used Languages" />
+<img width="520" src="https://streak-stats.demolab.com/?user=themanroshan&amp;background=FFFFFF&amp;border=D9E4F4&amp;stroke=D9E4F4&amp;ring=2563EB&amp;fire=2563EB&amp;currStreakNum=132647&amp;sideNums=132647&amp;currStreakLabel=173F8A&amp;sideLabels=173F8A&amp;dates=4E6382" alt="Total contributions, current and longest streak" />
 
-</div>
-
-### Contribution Streak
-
-<div align="center">
-
-<img width="540" src="https://streak-stats.demolab.com/?user=themanroshan&background=0B1222&border=183453&stroke=183453&ring=2DD4BF&fire=2DD4BF&currStreakNum=F8FAFC&sideNums=F8FAFC&currStreakLabel=2DD4BF&sideLabels=2DD4BF&dates=CBD5E1" alt="Total Contributions, Current Streak and Longest Streak" />
-
-</div>
-
-### Contribution Calendar & All-Time Activity
-
-<div align="center">
-
-<img width="680" src="https://gitshine.com/card/themanroshan?theme=dark" alt="GitHub Contribution Calendar and All-Time Activity" />
-
-</div>
-
-### Contribution Activity Graph
-
-<div align="center">
-
-<img width="680" src="https://gitshine.com/graph?username=themanroshan&bg_color=0B1222&color=F8FAFC&title_color=2DD4BF&line=2DD4BF&point=F8FAFC&area=true&area_color=0D9488&hide_border=true&days=31&custom_title=GitHub%20Contribution%20Activity" alt="GitHub Contribution Activity Graph" />
+<img width="650" src="https://github-readme-activity-graph.vercel.app/graph?username=themanroshan&amp;bg_color=FFFFFF&amp;color=173F8A&amp;line=2563EB&amp;point=173F8A&amp;area=true&amp;area_color=DBEAFE&amp;hide_border=false&amp;border_color=D9E4F4" alt="GitHub contribution activity graph" />
 
 </div>
