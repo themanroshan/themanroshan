@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="280" viewBox="0 0 1200 280" role="img" aria-labelledby="title desc">
+  <title id="title">Roshan Manjal</title>
+  <desc id="desc">Vivekanand Education Society’s Institute of Technology. B.E. in Artificial Intelligence and Data Science, 2027. Python, SQL, Data, AI.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#090C12"/>
+      <stop offset="100%" stop-color="#111B2B"/>
+    </linearGradient>
+    <radialGradient id="glow">
+      <stop offset="0%" stop-color="#2563EB" stop-opacity=".15"/>
+      <stop offset="100%" stop-color="#2563EB" stop-opacity="0"/>
+    </radialGradient>
+    <clipPath id="frame"><rect width="1200" height="280" rx="18"/></clipPath>
+  </defs>
+  <g clip-path="url(#frame)">
+    <rect width="1200" height="280" fill="url(#bg)"/>
+    <ellipse cx="600" cy="0" rx="510" ry="220" fill="url(#glow)"/>
+    <g fill="none" stroke="#335C91" stroke-width="1" opacity=".15">
+      <path d="M0 40H160L240 280 M0 65H160L248 280 M0 90H160L256 280 M0 115H160L264 280 M0 140H160L272 280 M0 165H160L280 280 M0 190H160L288 280 M0 215H160L296 280 M0 240H160L304 280"/>
+      <path d="M1200 40H1040L960 280 M1200 65H1040L952 280 M1200 90H1040L944 280 M1200 115H1040L936 280 M1200 140H1040L928 280 M1200 165H1040L920 280 M1200 190H1040L912 280 M1200 215H1040L904 280 M1200 240H1040L896 280"/>
+    </g>
+    <rect x="540" y="33" width="120" height="3" rx="1.5" fill="#5685C4"/>
+    <g font-family="Segoe UI, Arial, sans-serif" text-anchor="middle">
+      <text x="600" y="91" fill="#E2E8F0" font-size="48" font-weight="700" letter-spacing="3">ROSHAN MANJAL</text>
+      <text x="600" y="129" fill="#A1B9D8" font-size="21">Vivekanand Education Society’s Institute of Technology</text>
+      <text x="600" y="162" fill="#8297B5" font-size="18">B.E. in Artificial Intelligence and Data Science · 2027</text>
+      <g fill="#142136" stroke="#304D74">
+        <rect x="363" y="203" width="108" height="35" rx="17.5"/>
+        <rect x="485" y="203" width="108" height="35" rx="17.5"/>
+        <rect x="607" y="203" width="108" height="35" rx="17.5"/>
+        <rect x="729" y="203" width="108" height="35" rx="17.5"/>
+      </g>
+      <g fill="#9CBCE8" font-size="15" font-weight="600">
+        <text x="417" y="226">Python</text>
+        <text x="539" y="226">SQL</text>
+        <text x="661" y="226">Data</text>
+        <text x="783" y="226">AI</text>
+      </g>
+    </g>
+    <rect x="390" y="259" width="420" height="1" fill="#304D74" opacity=".65"/>
+  </g>
+</svg>
