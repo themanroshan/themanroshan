@@ -12,9 +12,9 @@
 
 Hi, I'm Roshan, a final-year B.E. student in Artificial Intelligence and Data Science at VESIT, Mumbai.
 
-I like working with data: cleaning it, finding out what it says, and showing it in a dashboard that is easy to read. I mostly use Power BI, SQL, Python and Excel. My projects here cover lending, telecom and retail data, and I have completed two internships, in data science and data analytics.
+As a fresher, I'm building my practical skills in data analytics by working on projects with Power BI, SQL, Python and Excel. So far I have worked with lending, telecom and retail data, and completed two internships, in data science and data analytics.
 
-I'm open to entry-level roles in data analytics and business intelligence.
+I enjoy cleaning data, finding what it says and showing it in a simple dashboard. I'm open to entry-level roles where I can learn from professionals, develop my practical skills and contribute to the team.
 
 ## Projects
 
@@ -83,11 +83,10 @@ Aug 2023 – May 2027 | CGPA: 8.10/10 (till Semester 6)
 - [NVIDIA Fundamentals of Deep Learning](https://learn.nvidia.com/certificates?id=23naSj4uQs2IG3I7-jMVpA)
 - Deloitte Data Analytics Job Simulation (Forage)
 
-## Recently Updated
+## GitHub Activity
 
-<!-- RECENT:START -->
-- [Customer_Churn_Analysis](https://github.com/themanroshan/Customer_Churn_Analysis) (updated 23 Dec 2026)
-- [StudyAI_Assistant](https://github.com/themanroshan/StudyAI_Assistant) (updated 22 Dec 2026)
-- [Retail_Sales_Intelligence](https://github.com/themanroshan/Retail_Sales_Intelligence) (updated 20 Dec 2026)
-- [MSME_CreditLens](https://github.com/themanroshan/MSME_CreditLens) (updated 20 Dec 2026)
-<!-- RECENT:END -->
+<div align="center">
+
+<img src="https://streak-stats.demolab.com/?user=themanroshan&theme=transparent&hide_border=true" alt="GitHub contributions" height="170" />
+
+</div>
