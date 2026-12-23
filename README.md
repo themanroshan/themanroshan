@@ -87,6 +87,12 @@ Aug 2023 – May 2027 | CGPA: 8.10/10 (till Semester 6)
 
 <div align="center">
 
-<img src="https://streak-stats.demolab.com/?user=themanroshan&theme=transparent&hide_border=true" alt="GitHub contributions" height="170" />
+<img src="https://streak-stats.demolab.com/?user=themanroshan&theme=transparent&hide_border=true&hide_current_streak=true&hide_longest_streak=true&card_width=300" alt="Total contributions" />
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/themanroshan/themanroshan/output/github-snake-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/themanroshan/themanroshan/output/github-snake.svg" />
+  <img src="https://raw.githubusercontent.com/themanroshan/themanroshan/output/github-snake.svg" alt="Snake moving through my GitHub contributions" />
+</picture>
 
 </div>
