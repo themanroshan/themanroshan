@@ -51,13 +51,13 @@ A web app I contributed to. Students upload their notes, ask questions about the
 
 **Data Science Intern, XYlofy AI** | Remote | Jun 2026 – Jul 2026
 
-- [Sales Forecasting](https://github.com/themanroshan/Sales_Forecasting): analysed 9,800 sales records, compared three forecasting models with a simple baseline, and built a five-page dashboard.
-- [Employee Attrition](https://github.com/themanroshan/Employee_Attrition_Prediction): studied 1,470 employee records. Attrition was 30.5% among overtime workers and 10.4% among others.
-- [House Price Prediction](https://github.com/themanroshan/House_Price_Prediction): a machine learning task on house prices.
+- Analysed 9,800 sales records, compared three forecasting models with a simple baseline, and built a five-page dashboard.
+- Studied 1,470 employee records. Attrition was 30.5% among overtime workers and 10.4% among others.
+- A machine learning task on house prices.
 
 **Data Analytics Intern, CodeAlpha** | Remote | Jun 2026 – Jul 2026
 
-- [Data Analytics Tasks](https://github.com/themanroshan/CodeAlpha_DataAnalytics): collected book data from a website with BeautifulSoup, and explored 891 Titanic passenger records using eight charts.
+- Collected book data from a website with BeautifulSoup, and explored 891 Titanic passenger records using eight charts.
 
 ## Skills
 
